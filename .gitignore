@@ -9,3 +9,8 @@ next-env.d.ts
 !.env.example
 .DS_Store
 npm-debug.log*
+
+# Python / Java build output
+__pycache__/
+*.egg-info/
+java/build/

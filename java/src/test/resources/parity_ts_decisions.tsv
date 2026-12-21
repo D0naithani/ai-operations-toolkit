@@ -1,0 +1,1621 @@
+title	amount	urgency	risk	strategic	within	route	rule	owner
+Renew community platform subscription	0	1	1	1	true	defer	R4	-
+Renew community platform subscription	0	1	1	1	false	defer	R4	-
+Renew community platform subscription	0	1	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	1	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	1	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	1	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	1	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	1	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	0	1	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	1	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	1	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	1	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	1	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	0	1	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	0	1	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	0	1	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	0	1	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	0	1	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	0	3	1	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	0	3	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	3	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	3	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	0	3	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	3	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	0	3	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	3	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	0	3	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	0	3	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	0	3	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	0	3	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	0	3	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	0	5	1	1	true	handle	R5	m_cos
+Renew community platform subscription	0	5	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	0	5	1	3	true	handle	R5	m_cos
+Renew community platform subscription	0	5	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	5	1	5	true	handle	R5	m_cos
+Renew community platform subscription	0	5	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	5	3	1	true	handle	R5	m_cos
+Renew community platform subscription	0	5	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	0	5	3	3	true	handle	R5	m_cos
+Renew community platform subscription	0	5	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	0	5	3	5	true	handle	R5	m_cos
+Renew community platform subscription	0	5	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	0	5	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	0	5	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	0	5	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	0	5	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	0	5	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	0	5	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	400	1	1	1	true	defer	R4	-
+Renew community platform subscription	400	1	1	1	false	defer	R4	-
+Renew community platform subscription	400	1	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	1	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	1	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	1	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	1	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	1	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	400	1	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	1	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	1	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	1	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	1	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	400	1	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	400	1	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	400	1	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	400	1	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	400	1	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	400	3	1	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	400	3	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	3	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	3	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	400	3	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	3	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	400	3	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	3	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	400	3	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	400	3	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	400	3	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	400	3	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	400	3	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	400	5	1	1	true	handle	R5	m_cos
+Renew community platform subscription	400	5	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	400	5	1	3	true	handle	R5	m_cos
+Renew community platform subscription	400	5	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	5	1	5	true	handle	R5	m_cos
+Renew community platform subscription	400	5	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	5	3	1	true	handle	R5	m_cos
+Renew community platform subscription	400	5	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	400	5	3	3	true	handle	R5	m_cos
+Renew community platform subscription	400	5	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	400	5	3	5	true	handle	R5	m_cos
+Renew community platform subscription	400	5	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	400	5	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	400	5	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	400	5	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	400	5	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	400	5	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	400	5	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	1	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	1	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	1	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	1	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	1	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	1	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	1	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	1	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	1	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	1	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	3	1	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	3	1	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	3	3	1	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	3	3	3	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	3	3	5	true	delegate	R5b	m_sarah
+Renew community platform subscription	1500	3	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	3	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	3	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	1	1	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	5	1	3	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	5	1	5	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	5	3	1	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	5	3	3	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	1500	5	3	5	true	handle	R5	m_cos
+Renew community platform subscription	1500	5	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	1500	5	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	1500	5	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	1	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	1	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	1	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	1	3	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	3	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	3	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	1	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	1	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	1	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	1	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	1	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	1	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	3	3	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	3	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	3	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	3	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	3	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	3	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	1	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	1	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	1	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	1	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	1	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	1	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	5	3	1	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	3	1	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	3	3	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	3	3	false	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	3	5	true	delegate	R6	m_sarah
+Renew community platform subscription	3000	5	3	5	false	escalate	R3	m_ceo
+Renew community platform subscription	3000	5	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	3000	5	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	1	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	1	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	1	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	1	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	1	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	1	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	3	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	1	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	1	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	1	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	1	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	1	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	1	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	1	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	1	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	3	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	3	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	3	5	5	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	1	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	1	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	1	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	1	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	1	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	1	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	1	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	1	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	3	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	3	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	5	true	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	3	5	false	escalate	R2	m_ceo
+Renew community platform subscription	6000	5	5	1	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	5	1	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	5	3	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	5	3	false	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	5	5	true	escalate	R1	m_ceo
+Renew community platform subscription	6000	5	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	0	1	1	1	true	defer	R4	-
+Set up new payment plan option	0	1	1	1	false	defer	R4	-
+Set up new payment plan option	0	1	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	0	1	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	1	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	0	1	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	1	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	0	1	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	0	1	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	0	1	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	1	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	0	1	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	1	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	0	1	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	0	1	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	0	1	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	0	1	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	0	1	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	0	3	1	1	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	0	3	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	3	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	3	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	0	3	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	3	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	0	3	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	3	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	0	3	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	0	3	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	0	3	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	0	3	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	0	3	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	0	5	1	1	true	handle	R5	m_cos
+Set up new payment plan option	0	5	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	0	5	1	3	true	handle	R5	m_cos
+Set up new payment plan option	0	5	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	5	1	5	true	handle	R5	m_cos
+Set up new payment plan option	0	5	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	5	3	1	true	handle	R5	m_cos
+Set up new payment plan option	0	5	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	0	5	3	3	true	handle	R5	m_cos
+Set up new payment plan option	0	5	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	0	5	3	5	true	handle	R5	m_cos
+Set up new payment plan option	0	5	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	0	5	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	0	5	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	0	5	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	0	5	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	0	5	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	0	5	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	400	1	1	1	true	defer	R4	-
+Set up new payment plan option	400	1	1	1	false	defer	R4	-
+Set up new payment plan option	400	1	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	400	1	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	1	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	400	1	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	1	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	400	1	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	400	1	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	400	1	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	1	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	400	1	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	1	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	400	1	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	400	1	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	400	1	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	400	1	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	400	1	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	400	3	1	1	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	400	3	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	3	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	3	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	400	3	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	3	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	400	3	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	3	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	400	3	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	400	3	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	400	3	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	400	3	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	400	3	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	400	5	1	1	true	handle	R5	m_cos
+Set up new payment plan option	400	5	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	400	5	1	3	true	handle	R5	m_cos
+Set up new payment plan option	400	5	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	5	1	5	true	handle	R5	m_cos
+Set up new payment plan option	400	5	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	5	3	1	true	handle	R5	m_cos
+Set up new payment plan option	400	5	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	400	5	3	3	true	handle	R5	m_cos
+Set up new payment plan option	400	5	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	400	5	3	5	true	handle	R5	m_cos
+Set up new payment plan option	400	5	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	400	5	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	400	5	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	400	5	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	400	5	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	400	5	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	400	5	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	1	1	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	1	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	1	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	1	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	1	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	1	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	1	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	1	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	1	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	1	1	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	3	1	3	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	3	1	5	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	3	3	1	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	3	3	3	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	3	3	5	true	delegate	R5b	m_leo
+Set up new payment plan option	1500	3	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	3	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	3	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	1	1	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	5	1	3	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	5	1	5	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	5	3	1	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	1500	5	3	3	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	1500	5	3	5	true	handle	R5	m_cos
+Set up new payment plan option	1500	5	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	1500	5	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	1500	5	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	1	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	1	1	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	1	1	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	1	3	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	1	3	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	1	3	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	1	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	1	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	1	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	1	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	3	1	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	3	1	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	3	3	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	3	3	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	3	3	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	3	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	3	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	3	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	1	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	1	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	5	1	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	1	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	5	1	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	1	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	5	3	1	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	3	1	false	delegate	R6	m_leo
+Set up new payment plan option	3000	5	3	3	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	3	3	false	delegate	R6	m_leo
+Set up new payment plan option	3000	5	3	5	true	delegate	R6	m_leo
+Set up new payment plan option	3000	5	3	5	false	escalate	R3	m_ceo
+Set up new payment plan option	3000	5	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	3000	5	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	1	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	1	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	1	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	1	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	1	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	1	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	3	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	1	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	1	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	1	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	1	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	1	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	1	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	1	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	1	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	3	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	3	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	3	5	5	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	1	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	1	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	1	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	1	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	1	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	1	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	1	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	1	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	3	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	3	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	5	true	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	3	5	false	escalate	R2	m_ceo
+Set up new payment plan option	6000	5	5	1	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	5	1	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	5	3	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	5	3	false	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	5	5	true	escalate	R1	m_ceo
+Set up new payment plan option	6000	5	5	5	false	escalate	R1	m_ceo
+Sign new office lease	0	1	1	1	true	defer	R4	-
+Sign new office lease	0	1	1	1	false	defer	R4	-
+Sign new office lease	0	1	1	3	true	handle	R5	m_cos
+Sign new office lease	0	1	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	1	1	5	true	handle	R5	m_cos
+Sign new office lease	0	1	1	5	false	escalate	R3	m_ceo
+Sign new office lease	0	1	3	1	true	handle	R5	m_cos
+Sign new office lease	0	1	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	0	1	3	3	true	handle	R5	m_cos
+Sign new office lease	0	1	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	1	3	5	true	handle	R5	m_cos
+Sign new office lease	0	1	3	5	false	escalate	R3	m_ceo
+Sign new office lease	0	1	5	1	true	escalate	R1	m_ceo
+Sign new office lease	0	1	5	1	false	escalate	R1	m_ceo
+Sign new office lease	0	1	5	3	true	escalate	R1	m_ceo
+Sign new office lease	0	1	5	3	false	escalate	R1	m_ceo
+Sign new office lease	0	1	5	5	true	escalate	R1	m_ceo
+Sign new office lease	0	1	5	5	false	escalate	R1	m_ceo
+Sign new office lease	0	3	1	1	true	handle	R5	m_cos
+Sign new office lease	0	3	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	0	3	1	3	true	handle	R5	m_cos
+Sign new office lease	0	3	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	3	1	5	true	handle	R5	m_cos
+Sign new office lease	0	3	1	5	false	escalate	R3	m_ceo
+Sign new office lease	0	3	3	1	true	handle	R5	m_cos
+Sign new office lease	0	3	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	0	3	3	3	true	handle	R5	m_cos
+Sign new office lease	0	3	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	3	3	5	true	handle	R5	m_cos
+Sign new office lease	0	3	3	5	false	escalate	R3	m_ceo
+Sign new office lease	0	3	5	1	true	escalate	R1	m_ceo
+Sign new office lease	0	3	5	1	false	escalate	R1	m_ceo
+Sign new office lease	0	3	5	3	true	escalate	R1	m_ceo
+Sign new office lease	0	3	5	3	false	escalate	R1	m_ceo
+Sign new office lease	0	3	5	5	true	escalate	R1	m_ceo
+Sign new office lease	0	3	5	5	false	escalate	R1	m_ceo
+Sign new office lease	0	5	1	1	true	handle	R5	m_cos
+Sign new office lease	0	5	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	0	5	1	3	true	handle	R5	m_cos
+Sign new office lease	0	5	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	5	1	5	true	handle	R5	m_cos
+Sign new office lease	0	5	1	5	false	escalate	R3	m_ceo
+Sign new office lease	0	5	3	1	true	handle	R5	m_cos
+Sign new office lease	0	5	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	0	5	3	3	true	handle	R5	m_cos
+Sign new office lease	0	5	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	0	5	3	5	true	handle	R5	m_cos
+Sign new office lease	0	5	3	5	false	escalate	R3	m_ceo
+Sign new office lease	0	5	5	1	true	escalate	R1	m_ceo
+Sign new office lease	0	5	5	1	false	escalate	R1	m_ceo
+Sign new office lease	0	5	5	3	true	escalate	R1	m_ceo
+Sign new office lease	0	5	5	3	false	escalate	R1	m_ceo
+Sign new office lease	0	5	5	5	true	escalate	R1	m_ceo
+Sign new office lease	0	5	5	5	false	escalate	R1	m_ceo
+Sign new office lease	400	1	1	1	true	defer	R4	-
+Sign new office lease	400	1	1	1	false	defer	R4	-
+Sign new office lease	400	1	1	3	true	handle	R5	m_cos
+Sign new office lease	400	1	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	1	1	5	true	handle	R5	m_cos
+Sign new office lease	400	1	1	5	false	escalate	R3	m_ceo
+Sign new office lease	400	1	3	1	true	handle	R5	m_cos
+Sign new office lease	400	1	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	400	1	3	3	true	handle	R5	m_cos
+Sign new office lease	400	1	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	1	3	5	true	handle	R5	m_cos
+Sign new office lease	400	1	3	5	false	escalate	R3	m_ceo
+Sign new office lease	400	1	5	1	true	escalate	R1	m_ceo
+Sign new office lease	400	1	5	1	false	escalate	R1	m_ceo
+Sign new office lease	400	1	5	3	true	escalate	R1	m_ceo
+Sign new office lease	400	1	5	3	false	escalate	R1	m_ceo
+Sign new office lease	400	1	5	5	true	escalate	R1	m_ceo
+Sign new office lease	400	1	5	5	false	escalate	R1	m_ceo
+Sign new office lease	400	3	1	1	true	handle	R5	m_cos
+Sign new office lease	400	3	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	400	3	1	3	true	handle	R5	m_cos
+Sign new office lease	400	3	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	3	1	5	true	handle	R5	m_cos
+Sign new office lease	400	3	1	5	false	escalate	R3	m_ceo
+Sign new office lease	400	3	3	1	true	handle	R5	m_cos
+Sign new office lease	400	3	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	400	3	3	3	true	handle	R5	m_cos
+Sign new office lease	400	3	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	3	3	5	true	handle	R5	m_cos
+Sign new office lease	400	3	3	5	false	escalate	R3	m_ceo
+Sign new office lease	400	3	5	1	true	escalate	R1	m_ceo
+Sign new office lease	400	3	5	1	false	escalate	R1	m_ceo
+Sign new office lease	400	3	5	3	true	escalate	R1	m_ceo
+Sign new office lease	400	3	5	3	false	escalate	R1	m_ceo
+Sign new office lease	400	3	5	5	true	escalate	R1	m_ceo
+Sign new office lease	400	3	5	5	false	escalate	R1	m_ceo
+Sign new office lease	400	5	1	1	true	handle	R5	m_cos
+Sign new office lease	400	5	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	400	5	1	3	true	handle	R5	m_cos
+Sign new office lease	400	5	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	5	1	5	true	handle	R5	m_cos
+Sign new office lease	400	5	1	5	false	escalate	R3	m_ceo
+Sign new office lease	400	5	3	1	true	handle	R5	m_cos
+Sign new office lease	400	5	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	400	5	3	3	true	handle	R5	m_cos
+Sign new office lease	400	5	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	400	5	3	5	true	handle	R5	m_cos
+Sign new office lease	400	5	3	5	false	escalate	R3	m_ceo
+Sign new office lease	400	5	5	1	true	escalate	R1	m_ceo
+Sign new office lease	400	5	5	1	false	escalate	R1	m_ceo
+Sign new office lease	400	5	5	3	true	escalate	R1	m_ceo
+Sign new office lease	400	5	5	3	false	escalate	R1	m_ceo
+Sign new office lease	400	5	5	5	true	escalate	R1	m_ceo
+Sign new office lease	400	5	5	5	false	escalate	R1	m_ceo
+Sign new office lease	1500	1	1	1	true	handle	R5	m_cos
+Sign new office lease	1500	1	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	1	1	3	true	handle	R5	m_cos
+Sign new office lease	1500	1	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	1	1	5	true	handle	R5	m_cos
+Sign new office lease	1500	1	1	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	1	3	1	true	handle	R5	m_cos
+Sign new office lease	1500	1	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	1	3	3	true	handle	R5	m_cos
+Sign new office lease	1500	1	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	1	3	5	true	handle	R5	m_cos
+Sign new office lease	1500	1	3	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	1	5	1	true	escalate	R1	m_ceo
+Sign new office lease	1500	1	5	1	false	escalate	R1	m_ceo
+Sign new office lease	1500	1	5	3	true	escalate	R1	m_ceo
+Sign new office lease	1500	1	5	3	false	escalate	R1	m_ceo
+Sign new office lease	1500	1	5	5	true	escalate	R1	m_ceo
+Sign new office lease	1500	1	5	5	false	escalate	R1	m_ceo
+Sign new office lease	1500	3	1	1	true	handle	R5	m_cos
+Sign new office lease	1500	3	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	3	1	3	true	handle	R5	m_cos
+Sign new office lease	1500	3	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	3	1	5	true	handle	R5	m_cos
+Sign new office lease	1500	3	1	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	3	3	1	true	handle	R5	m_cos
+Sign new office lease	1500	3	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	3	3	3	true	handle	R5	m_cos
+Sign new office lease	1500	3	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	3	3	5	true	handle	R5	m_cos
+Sign new office lease	1500	3	3	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	3	5	1	true	escalate	R1	m_ceo
+Sign new office lease	1500	3	5	1	false	escalate	R1	m_ceo
+Sign new office lease	1500	3	5	3	true	escalate	R1	m_ceo
+Sign new office lease	1500	3	5	3	false	escalate	R1	m_ceo
+Sign new office lease	1500	3	5	5	true	escalate	R1	m_ceo
+Sign new office lease	1500	3	5	5	false	escalate	R1	m_ceo
+Sign new office lease	1500	5	1	1	true	handle	R5	m_cos
+Sign new office lease	1500	5	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	5	1	3	true	handle	R5	m_cos
+Sign new office lease	1500	5	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	5	1	5	true	handle	R5	m_cos
+Sign new office lease	1500	5	1	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	5	3	1	true	handle	R5	m_cos
+Sign new office lease	1500	5	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	1500	5	3	3	true	handle	R5	m_cos
+Sign new office lease	1500	5	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	1500	5	3	5	true	handle	R5	m_cos
+Sign new office lease	1500	5	3	5	false	escalate	R3	m_ceo
+Sign new office lease	1500	5	5	1	true	escalate	R1	m_ceo
+Sign new office lease	1500	5	5	1	false	escalate	R1	m_ceo
+Sign new office lease	1500	5	5	3	true	escalate	R1	m_ceo
+Sign new office lease	1500	5	5	3	false	escalate	R1	m_ceo
+Sign new office lease	1500	5	5	5	true	escalate	R1	m_ceo
+Sign new office lease	1500	5	5	5	false	escalate	R1	m_ceo
+Sign new office lease	3000	1	1	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	1	1	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	1	1	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	1	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	1	3	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	1	3	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	1	3	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	1	3	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	1	5	1	true	escalate	R1	m_ceo
+Sign new office lease	3000	1	5	1	false	escalate	R1	m_ceo
+Sign new office lease	3000	1	5	3	true	escalate	R1	m_ceo
+Sign new office lease	3000	1	5	3	false	escalate	R1	m_ceo
+Sign new office lease	3000	1	5	5	true	escalate	R1	m_ceo
+Sign new office lease	3000	1	5	5	false	escalate	R1	m_ceo
+Sign new office lease	3000	3	1	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	3	1	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	3	1	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	1	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	3	3	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	3	3	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	3	3	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	3	3	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	3	5	1	true	escalate	R1	m_ceo
+Sign new office lease	3000	3	5	1	false	escalate	R1	m_ceo
+Sign new office lease	3000	3	5	3	true	escalate	R1	m_ceo
+Sign new office lease	3000	3	5	3	false	escalate	R1	m_ceo
+Sign new office lease	3000	3	5	5	true	escalate	R1	m_ceo
+Sign new office lease	3000	3	5	5	false	escalate	R1	m_ceo
+Sign new office lease	3000	5	1	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	1	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	5	1	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	1	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	5	1	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	1	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	5	3	1	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	3	1	false	escalate	R6c	m_ceo
+Sign new office lease	3000	5	3	3	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	3	3	false	escalate	R6c	m_ceo
+Sign new office lease	3000	5	3	5	true	escalate	R6b	m_ceo
+Sign new office lease	3000	5	3	5	false	escalate	R3	m_ceo
+Sign new office lease	3000	5	5	1	true	escalate	R1	m_ceo
+Sign new office lease	3000	5	5	1	false	escalate	R1	m_ceo
+Sign new office lease	3000	5	5	3	true	escalate	R1	m_ceo
+Sign new office lease	3000	5	5	3	false	escalate	R1	m_ceo
+Sign new office lease	3000	5	5	5	true	escalate	R1	m_ceo
+Sign new office lease	3000	5	5	5	false	escalate	R1	m_ceo
+Sign new office lease	6000	1	1	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	1	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	1	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	1	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	1	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	1	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	1	3	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	1	5	1	true	escalate	R1	m_ceo
+Sign new office lease	6000	1	5	1	false	escalate	R1	m_ceo
+Sign new office lease	6000	1	5	3	true	escalate	R1	m_ceo
+Sign new office lease	6000	1	5	3	false	escalate	R1	m_ceo
+Sign new office lease	6000	1	5	5	true	escalate	R1	m_ceo
+Sign new office lease	6000	1	5	5	false	escalate	R1	m_ceo
+Sign new office lease	6000	3	1	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	1	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	1	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	1	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	1	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	1	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	3	3	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	3	5	1	true	escalate	R1	m_ceo
+Sign new office lease	6000	3	5	1	false	escalate	R1	m_ceo
+Sign new office lease	6000	3	5	3	true	escalate	R1	m_ceo
+Sign new office lease	6000	3	5	3	false	escalate	R1	m_ceo
+Sign new office lease	6000	3	5	5	true	escalate	R1	m_ceo
+Sign new office lease	6000	3	5	5	false	escalate	R1	m_ceo
+Sign new office lease	6000	5	1	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	1	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	1	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	1	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	1	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	1	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	1	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	1	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	3	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	3	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	5	true	escalate	R2	m_ceo
+Sign new office lease	6000	5	3	5	false	escalate	R2	m_ceo
+Sign new office lease	6000	5	5	1	true	escalate	R1	m_ceo
+Sign new office lease	6000	5	5	1	false	escalate	R1	m_ceo
+Sign new office lease	6000	5	5	3	true	escalate	R1	m_ceo
+Sign new office lease	6000	5	5	3	false	escalate	R1	m_ceo
+Sign new office lease	6000	5	5	5	true	escalate	R1	m_ceo
+Sign new office lease	6000	5	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	0	1	1	1	true	defer	R4	-
+Refresh landing page copy	0	1	1	1	false	defer	R4	-
+Refresh landing page copy	0	1	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	1	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	1	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	1	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	1	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	1	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	0	1	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	1	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	1	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	1	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	1	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	0	1	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	0	1	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	0	1	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	0	1	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	0	1	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	0	3	1	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	0	3	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	3	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	3	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	0	3	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	3	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	0	3	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	3	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	0	3	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	0	3	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	0	3	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	0	3	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	0	3	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	0	5	1	1	true	handle	R5	m_cos
+Refresh landing page copy	0	5	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	0	5	1	3	true	handle	R5	m_cos
+Refresh landing page copy	0	5	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	5	1	5	true	handle	R5	m_cos
+Refresh landing page copy	0	5	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	5	3	1	true	handle	R5	m_cos
+Refresh landing page copy	0	5	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	0	5	3	3	true	handle	R5	m_cos
+Refresh landing page copy	0	5	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	0	5	3	5	true	handle	R5	m_cos
+Refresh landing page copy	0	5	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	0	5	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	0	5	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	0	5	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	0	5	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	0	5	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	0	5	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	400	1	1	1	true	defer	R4	-
+Refresh landing page copy	400	1	1	1	false	defer	R4	-
+Refresh landing page copy	400	1	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	1	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	1	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	1	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	1	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	1	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	400	1	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	1	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	1	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	1	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	1	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	400	1	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	400	1	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	400	1	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	400	1	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	400	1	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	400	3	1	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	400	3	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	3	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	3	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	400	3	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	3	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	400	3	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	3	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	400	3	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	400	3	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	400	3	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	400	3	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	400	3	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	400	5	1	1	true	handle	R5	m_cos
+Refresh landing page copy	400	5	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	400	5	1	3	true	handle	R5	m_cos
+Refresh landing page copy	400	5	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	5	1	5	true	handle	R5	m_cos
+Refresh landing page copy	400	5	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	5	3	1	true	handle	R5	m_cos
+Refresh landing page copy	400	5	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	400	5	3	3	true	handle	R5	m_cos
+Refresh landing page copy	400	5	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	400	5	3	5	true	handle	R5	m_cos
+Refresh landing page copy	400	5	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	400	5	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	400	5	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	400	5	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	400	5	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	400	5	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	400	5	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	1	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	1	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	1	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	1	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	1	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	1	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	1	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	1	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	1	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	1	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	3	1	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	3	1	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	3	3	1	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	3	3	3	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	3	3	5	true	delegate	R5b	m_jordan
+Refresh landing page copy	1500	3	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	3	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	3	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	1	1	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	5	1	3	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	5	1	5	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	5	3	1	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	5	3	3	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	1500	5	3	5	true	handle	R5	m_cos
+Refresh landing page copy	1500	5	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	1500	5	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	1500	5	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	1	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	1	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	1	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	1	3	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	3	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	3	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	1	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	1	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	1	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	1	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	1	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	1	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	3	3	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	3	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	3	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	3	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	3	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	3	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	1	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	1	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	1	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	1	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	1	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	1	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	5	3	1	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	3	1	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	3	3	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	3	3	false	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	3	5	true	delegate	R6	m_jordan
+Refresh landing page copy	3000	5	3	5	false	escalate	R3	m_ceo
+Refresh landing page copy	3000	5	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	3000	5	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	1	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	1	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	1	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	1	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	1	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	1	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	3	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	1	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	1	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	1	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	1	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	1	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	1	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	1	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	1	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	3	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	3	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	3	5	5	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	1	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	1	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	1	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	1	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	1	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	1	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	1	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	1	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	3	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	3	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	5	true	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	3	5	false	escalate	R2	m_ceo
+Refresh landing page copy	6000	5	5	1	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	5	1	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	5	3	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	5	3	false	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	5	5	true	escalate	R1	m_ceo
+Refresh landing page copy	6000	5	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	1	1	true	defer	R4	-
+Review DM qualification scripts	0	1	1	1	false	defer	R4	-
+Review DM qualification scripts	0	1	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	1	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	1	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	1	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	1	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	1	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	0	1	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	1	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	1	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	1	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	1	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	1	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	1	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	0	3	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	3	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	3	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	0	3	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	3	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	0	3	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	3	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	3	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	1	1	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	0	5	1	3	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	5	1	5	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	5	3	1	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	0	5	3	3	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	0	5	3	5	true	handle	R5	m_cos
+Review DM qualification scripts	0	5	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	0	5	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	0	5	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	1	1	true	defer	R4	-
+Review DM qualification scripts	400	1	1	1	false	defer	R4	-
+Review DM qualification scripts	400	1	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	1	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	1	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	1	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	1	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	1	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	400	1	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	1	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	1	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	1	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	1	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	1	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	1	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	400	3	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	3	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	3	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	400	3	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	3	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	400	3	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	3	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	3	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	1	1	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	400	5	1	3	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	5	1	5	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	5	3	1	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	400	5	3	3	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	400	5	3	5	true	handle	R5	m_cos
+Review DM qualification scripts	400	5	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	400	5	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	400	5	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	1	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	1	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	1	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	1	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	1	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	1	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	1	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	1	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	1	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	1	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	3	1	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	3	1	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	3	3	1	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	3	3	3	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	3	3	5	true	delegate	R5b	m_maya
+Review DM qualification scripts	1500	3	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	3	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	3	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	1	1	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	5	1	3	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	5	1	5	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	5	3	1	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	5	3	3	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	1500	5	3	5	true	handle	R5	m_cos
+Review DM qualification scripts	1500	5	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	1500	5	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	1500	5	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	1	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	1	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	1	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	1	3	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	3	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	3	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	1	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	1	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	1	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	1	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	1	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	1	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	3	3	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	3	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	3	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	3	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	3	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	3	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	1	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	1	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	1	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	1	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	1	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	1	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	5	3	1	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	3	1	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	3	3	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	3	3	false	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	3	5	true	delegate	R6	m_maya
+Review DM qualification scripts	3000	5	3	5	false	escalate	R3	m_ceo
+Review DM qualification scripts	3000	5	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	3000	5	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	1	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	1	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	1	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	1	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	1	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	1	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	3	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	1	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	1	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	1	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	1	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	1	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	1	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	1	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	1	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	3	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	3	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	3	5	5	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	1	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	1	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	1	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	1	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	1	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	1	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	1	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	1	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	3	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	3	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	5	true	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	3	5	false	escalate	R2	m_ceo
+Review DM qualification scripts	6000	5	5	1	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	5	1	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	5	3	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	5	3	false	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	5	5	true	escalate	R1	m_ceo
+Review DM qualification scripts	6000	5	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	1	1	true	defer	R4	-
+Book the quarterly offsite venue	0	1	1	1	false	defer	R4	-
+Book the quarterly offsite venue	0	1	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	1	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	1	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	1	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	1	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	1	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	1	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	1	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	1	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	1	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	1	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	1	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	3	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	3	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	3	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	3	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	3	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	3	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	3	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	3	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	5	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	5	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	5	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	5	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	0	5	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	0	5	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	0	5	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	0	5	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	1	1	true	defer	R4	-
+Book the quarterly offsite venue	400	1	1	1	false	defer	R4	-
+Book the quarterly offsite venue	400	1	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	1	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	1	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	1	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	1	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	1	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	1	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	1	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	1	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	1	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	1	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	1	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	3	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	3	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	3	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	3	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	3	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	3	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	3	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	3	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	5	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	5	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	5	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	5	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	400	5	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	400	5	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	400	5	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	400	5	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	1	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	1	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	1	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	1	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	1	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	1	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	1	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	1	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	3	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	3	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	3	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	3	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	3	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	3	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	3	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	3	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	1	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	5	1	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	5	1	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	5	3	1	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	5	3	3	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	1500	5	3	5	true	handle	R5	m_cos
+Book the quarterly offsite venue	1500	5	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	1500	5	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	1500	5	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	1	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	1	1	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	1	1	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	1	3	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	1	3	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	1	3	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	1	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	1	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	1	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	1	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	3	1	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	3	1	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	3	3	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	3	3	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	3	3	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	3	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	3	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	3	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	1	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	1	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	5	1	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	1	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	5	1	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	1	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	5	3	1	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	3	1	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	5	3	3	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	3	3	false	escalate	R6c	m_ceo
+Book the quarterly offsite venue	3000	5	3	5	true	escalate	R6b	m_ceo
+Book the quarterly offsite venue	3000	5	3	5	false	escalate	R3	m_ceo
+Book the quarterly offsite venue	3000	5	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	3000	5	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	1	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	1	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	1	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	1	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	1	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	1	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	3	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	1	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	1	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	1	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	1	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	1	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	1	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	1	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	1	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	3	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	3	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	3	5	5	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	1	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	1	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	1	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	1	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	1	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	1	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	1	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	1	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	3	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	3	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	5	true	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	3	5	false	escalate	R2	m_ceo
+Book the quarterly offsite venue	6000	5	5	1	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	5	1	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	5	3	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	5	3	false	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	5	5	true	escalate	R1	m_ceo
+Book the quarterly offsite venue	6000	5	5	5	false	escalate	R1	m_ceo

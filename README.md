@@ -2,6 +2,8 @@
 
 [Open the interactive portfolio](https://d0naithani.github.io/ai-operations-toolkit/)
 
+The public version uses a local rule-based parser and saves changes in your browser.
+
 Three compact tools for Chief of Staff, Founder's Office and AI Operations work, built around a fictional online education company.
 
 ## Tools
@@ -17,12 +19,16 @@ Tracks milestones, owners, deadlines, overdue work and blockers across three lau
 
 ## Stack
 
-Next.js · TypeScript · Tailwind CSS · Zustand · Zod · Vitest · optional Claude API (server-side)
+- **Web app:** Next.js · TypeScript · Tailwind CSS · optional Claude API (server-side)
+- **Python** (`python/`): brain-dump parser and launch analytics, with a command-line interface
+- **Java** (`java/`): decision & escalation engine, with a command-line interface
+
+Shared test cases compare the Python parser and Java routing engine with the web app.
 
 ## Run locally
 
 ```bash
-npm ci         # Node.js 24
-npm run dev     # http://localhost:3000
-npm test        # unit tests
+npm ci && npm run dev                          # Node.js 24, http://localhost:3000
+(cd python && python3 -m opstoolkit report)            # Python (3.10+)
+sh java/test.sh                                # Java (17+)
 ```

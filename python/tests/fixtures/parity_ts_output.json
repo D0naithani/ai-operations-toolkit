@@ -1,0 +1,208 @@
+{
+  "ref": "2026-12-21",
+  "generated_by": "src/lib/engines/brainDumpDemo.ts",
+  "cases": [
+    {
+      "input": "We need to finalise the academy sales page testimonials, check why DM conversions are falling, ask Sarah about the community onboarding emails, and make sure the evergreen offer pricing is ready before Friday.",
+      "summary": "4 action items across 3 projects, 1 follow-up added, 1 CEO decision flagged (1 already on the list).",
+      "warnings": [
+        "Decision “Approve evergreen offer pricing” matches an open decision already on the CEO list (“Approve evergreen price point”), so it is unticked to avoid a duplicate.",
+        "2 items have no deadline in the brain dump. Set one before approving, or leave it open."
+      ],
+      "tasks": [
+        {
+          "temp_id": "x1",
+          "title": "Finalise academy sales page testimonials",
+          "project_id": "p_academy",
+          "owner_id": "m_jordan",
+          "priority": "P2",
+          "due": null,
+          "depends_on": [],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x2",
+          "title": "Investigate why DM conversions are falling",
+          "project_id": "p_academy",
+          "owner_id": "m_maya",
+          "priority": "P1",
+          "due": null,
+          "depends_on": [],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x2f",
+          "title": "Share findings with CEO: why DM conversions are falling",
+          "project_id": "p_academy",
+          "owner_id": "m_cos",
+          "priority": "P2",
+          "due": "2026-12-24",
+          "depends_on": [
+            "x2"
+          ],
+          "is_follow_up": true
+        },
+        {
+          "temp_id": "x3",
+          "title": "Ask Sarah about community onboarding emails",
+          "project_id": "p_community",
+          "owner_id": "m_cos",
+          "priority": "P2",
+          "due": "2026-12-22",
+          "depends_on": [],
+          "is_follow_up": true
+        },
+        {
+          "temp_id": "x4",
+          "title": "Prepare options & confirm evergreen offer pricing is ready",
+          "project_id": "p_evergreen",
+          "owner_id": "m_cos",
+          "priority": "P1",
+          "due": "2026-12-24",
+          "depends_on": [],
+          "is_follow_up": false
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Approve evergreen offer pricing",
+          "project_id": "p_evergreen",
+          "need_by": "2026-12-24",
+          "include": false
+        }
+      ]
+    },
+    {
+      "input": "Okay a few things. Leo needs to chase the failed payments tomorrow. Can you look into why the community login integration is still stuck? Also decide whether we run a founding-member discount for alumni. Jordan should draft the evergreen sales page by next week, then set up the evergreen checkout once pricing is approved. Record a short welcome video for the community at some point.",
+      "summary": "5 action items across 2 projects, 1 follow-up added, 1 CEO decision flagged.",
+      "warnings": [
+        "“Chase failed payments” looks similar to an existing task: “Chase 4 failed instalment payments”. Review before approving.",
+        "“Draft evergreen sales page” looks similar to an existing task: “Outline evergreen sales page”. Review before approving.",
+        "3 items have no deadline in the brain dump. Set one before approving, or leave it open."
+      ],
+      "tasks": [
+        {
+          "temp_id": "x1",
+          "title": "Chase failed payments",
+          "project_id": null,
+          "owner_id": "m_leo",
+          "priority": "P1",
+          "due": "2026-12-22",
+          "depends_on": [],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x2",
+          "title": "Investigate why the community login integration is still stuck",
+          "project_id": "p_community",
+          "owner_id": "m_sarah",
+          "priority": "P2",
+          "due": null,
+          "depends_on": [],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x2f",
+          "title": "Share findings with CEO: why the community login integration is still stuck",
+          "project_id": "p_community",
+          "owner_id": "m_cos",
+          "priority": "P2",
+          "due": "2026-12-24",
+          "depends_on": [
+            "x2"
+          ],
+          "is_follow_up": true
+        },
+        {
+          "temp_id": "x4",
+          "title": "Draft evergreen sales page",
+          "project_id": "p_evergreen",
+          "owner_id": "m_jordan",
+          "priority": "P2",
+          "due": "2027-01-01",
+          "depends_on": [
+            "t_09"
+          ],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x5",
+          "title": "Set up evergreen checkout once pricing is approved",
+          "project_id": "p_evergreen",
+          "owner_id": "m_jordan",
+          "priority": "P2",
+          "due": null,
+          "depends_on": [
+            "x4"
+          ],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x6",
+          "title": "Record short welcome video for community",
+          "project_id": "p_community",
+          "owner_id": "m_ceo",
+          "priority": "P3",
+          "due": null,
+          "depends_on": [],
+          "is_follow_up": false
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Decide whether to run a founding-member discount for alumni",
+          "project_id": null,
+          "need_by": null,
+          "include": true
+        }
+      ]
+    },
+    {
+      "input": "Review the academy enrolment numbers by Thursday. Ask Maya for the latest DM-to-call conversion report. We should decide on the ad budget for the next intake. Update the onboarding SOP when you can.",
+      "summary": "3 action items across 1 project, 1 CEO decision flagged.",
+      "warnings": [
+        "1 item has no deadline in the brain dump. Set one before approving, or leave it open."
+      ],
+      "tasks": [
+        {
+          "temp_id": "x1",
+          "title": "Review academy enrolment numbers",
+          "project_id": "p_academy",
+          "owner_id": "m_leo",
+          "priority": "P1",
+          "due": "2026-12-24",
+          "depends_on": [],
+          "is_follow_up": false
+        },
+        {
+          "temp_id": "x2",
+          "title": "Ask Maya for latest DM-to-call conversion report",
+          "project_id": "p_academy",
+          "owner_id": "m_cos",
+          "priority": "P2",
+          "due": "2026-12-22",
+          "depends_on": [],
+          "is_follow_up": true
+        },
+        {
+          "temp_id": "x4",
+          "title": "Update onboarding SOP",
+          "project_id": null,
+          "owner_id": "m_sarah",
+          "priority": "P3",
+          "due": null,
+          "depends_on": [],
+          "is_follow_up": false
+        }
+      ],
+      "decisions": [
+        {
+          "title": "Decide on ad budget for the next intake",
+          "project_id": "p_academy",
+          "need_by": null,
+          "include": true
+        }
+      ]
+    }
+  ]
+}
