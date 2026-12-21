@@ -93,7 +93,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </header>
         <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6"><Hydrate>{children}</Hydrate></main>
         <footer className="mx-auto max-w-6xl px-4 pb-8 text-[11px] text-muted-foreground sm:px-6">
-          Portfolio project · all companies, people and figures are fictional · records are saved in this browser. Optional Claude extraction sends context to Anthropic.
+          Portfolio project · all companies, people and figures are fictional · records are saved in this browser. {process.env.NEXT_PUBLIC_PAGES !== "1" && "Optional Claude extraction sends context to Anthropic."}
         </footer>
       </ToastProvider>
     </TooltipProvider>

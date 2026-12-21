@@ -44,7 +44,7 @@ export function ModeBadge({ mode, model }: { mode: "demo" | "claude"; model?: st
   return mode === "claude" ? (
     <Badge variant="brand"><Sparkles /> Live AI · {model ?? "Claude"}</Badge>
   ) : (
-    <Badge variant="warning"><FlaskConical /> Simulated · rule-based demo parser</Badge>
+    <Badge variant="warning"><FlaskConical /> Local extraction · rule-based</Badge>
   );
 }
 

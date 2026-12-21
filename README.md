@@ -4,7 +4,7 @@
 
 The public version uses a local rule-based parser and saves changes in your browser.
 
-Three compact tools for Chief of Staff, Founder's Office and AI Operations work, built around a fictional online education company.
+Three compact tools for Chief of Staff, Founder's Office and AI Operations work, using fictional sales, product and client operations data.
 
 ## Tools
 
@@ -15,7 +15,7 @@ Turns unstructured founder notes into tasks with owners, priorities, deadlines, 
 Routes operational requests to *Handle*, *Delegate*, *Escalate to CEO* or *Defer* using a configurable delegated-authority policy. Every result shows the rule that fired, and overrides are logged with a reason.
 
 **3. Launch Operations Dashboard**
-Tracks milestones, owners, deadlines, overdue work and blockers across three launches. It scores project health and generates a weekly executive report from live data.
+Tracks milestones, owners, deadlines, overdue work and blockers across three projects. It scores project health and generates a weekly executive report from live data.
 
 ## Stack
 

@@ -10,17 +10,17 @@ import { COMPANY } from "@/lib/seed";
 const TOOLS = [
   {
     href: "/brain-dump", n: "01", icon: Brain, title: "Brain Dump → Action Tracker",
-    problem: "Founders think out loud. Meeting notes and voice memos hold real commitments that never become tracked work.",
+    problem: "Commitments made in meetings can get lost when nobody records an owner or a deadline.",
     does: "Extracts tasks, owners, priorities, deadlines, dependencies and approval-needed decisions. You review and edit before anything is saved, then track it.",
   },
   {
     href: "/decisions", n: "02", icon: Scale, title: "CEO Decision & Escalation Engine",
-    problem: "Everything lands on the CEO's desk because nobody has written down what can be handled without her.",
+    problem: "When spending limits and responsibilities are unclear, routine requests reach the CEO.",
     does: "Routes each request to Handle, Delegate, Escalate or Defer using a configurable authority policy, explains every call, and records the reason for each active override.",
   },
   {
     href: "/launch", n: "03", icon: LayoutDashboard, title: "Launch Operations Dashboard",
-    problem: "With three launches running at once, it is easy to miss a milestone or overlook a blocker.",
+    problem: "With several projects running at once, it is easy to miss a milestone or overlook a blocker.",
     does: "Tracks milestones, owners, deadlines, overdue work and blockers, scores project health transparently, and writes a weekly executive report from live data.",
   },
 ];
@@ -40,9 +40,9 @@ export default function Home() {
     <div>
       <section className="animate-fade-up pb-10 pt-6">
         <Badge variant="outline" className="mb-4 whitespace-normal leading-snug">Diva Naithani · Chief of Staff / AI Operations</Badge>
-        <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">From founder notes to launch decisions.</h1>
+        <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">From meeting notes to execution.</h1>
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
-          Built around a fictional online education company, <span className="text-foreground">{COMPANY}</span>, launching a mentorship academy, an evergreen course and a paid community. Every tool works without a paid API.
+          Turn meeting notes into assigned tasks, decide what needs the CEO’s attention and track delivery across projects. Explore all three workflows with fictional data from {COMPANY}.
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-2 text-xs">
           {status === null ? <span className="skeleton h-5 w-40" /> : status.claudeConfigured ? (

@@ -36,15 +36,15 @@ SUBJECT = re.compile(r"^([A-Z][a-z]+)\s+(?:really\s+)?(?:needs?|has|have|must|sh
 NOT_NAMES = {"We", "I", "You", "Someone", "Can", "Let", "Please", "Also", "Then", "And", "Okay", "Ok", "So"}
 
 PROJECT_KEYWORDS = {
-    "p_evergreen": re.compile(r"\bevergreen\b|\bself[- ]paced\b|\bcourse\b", I),
-    "p_community": re.compile(r"\bcommunity\b|\bmembership\b", I),
-    "p_academy": re.compile(r"\bacademy\b|\bmentorship\b|\bcohort\b|\b90[- ]day\b|\bintake\b|\bdms?\b|\benrol(?:ment|ments)?\b|\bstudents?\b", I),
+    "p_evergreen": re.compile(r"\bproduct\b|\bevergreen\b|\bself[- ]paced\b|\bcourse\b", I),
+    "p_community": re.compile(r"\bportal\b|\bcommunity\b|\bmembership\b", I),
+    "p_academy": re.compile(r"\bsales (?:campaign|pipeline)\b|\blead conversions?\b|\bacademy\b|\bmentorship\b|\bcohort\b|\b90[- ]day\b|\bintake\b|\bdms?\b|\benrol(?:ment|ments)?\b|\bstudents?\b", I),
 }
 
 ROLE_KEYWORDS = [
-    ("dm_qualifier", re.compile(r"\bdms?\b|\bconversions?\b|\bqualif|\bdiscovery calls?\b|\bcalls? booked\b|\bleads?\b", I), "DM / conversion work sits with the DM qualifier"),
-    ("processor", re.compile(r"\bpayments?\b|\bcheckout\b|\bcontracts?\b|\binvoices?\b|\brefunds?\b|\benrol|\binstal(?:l)?ments?\b|\bpayment plans?\b", I), "Payments and enrolment admin sit with the processor"),
-    ("marketing", re.compile(r"\blanding page\b|\bsales page\b|\bads?\b|\bcreative\b|\bfunnel\b|\bcopy\b|\bpromo(?:tion)?\b|\bsocial\b|\bwebinar\b", I), "Pages, ads and copy sit with the marketing contractor"),
+    ("dm_qualifier", re.compile(r"\bdms?\b|\bconversions?\b|\bqualif|\bdiscovery calls?\b|\bcalls? booked\b|\bleads?\b", I), "Sales owns lead conversion"),
+    ("processor", re.compile(r"\bpayments?\b|\bcheckout\b|\bcontracts?\b|\binvoices?\b|\brefunds?\b|\benrol|\binstal(?:l)?ments?\b|\bpayment plans?\b", I), "Finance handles payments and contracts"),
+    ("marketing", re.compile(r"\blanding page\b|\bsales page\b|\bads?\b|\bcreative\b|\bfunnel\b|\bcopy\b|\bpromo(?:tion)?\b|\bsocial\b|\bwebinar\b", I), "Marketing handles pages, ads and copy"),
     ("ops", re.compile(r"\bonboarding\b|\bemail sequence\b|\bautomation|\bzap|\bsop\b|\bplatform\b|\bintegration\b|\bemails?\b", I), "Onboarding, email and systems sit with operations"),
     ("ceo", re.compile(r"\brecord\b|\bfilm\b|\bteach\b|\blive call\b|\bvideo\b", I), "Only the CEO can record or teach"),
 ]

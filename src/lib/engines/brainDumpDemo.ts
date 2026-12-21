@@ -28,15 +28,15 @@ const VERBS = new Set([
 const FILLERS = /^(?:(?:and|also|then|plus|so|oh|okay|ok|right|please|honestly|basically|um|uh)\b[\s,]*)*(?:(?:we|i|you|someone)\s+(?:really\s+)?(?:need|needs|have|has|must|should|gotta|got)\s+(?:to\s+)?|can\s+(?:you|we|someone)\s+|could\s+(?:you|we)\s+|let'?s\s+|need\s+to\s+|don'?t\s+forget\s+to\s+|remember\s+to\s+)?/i;
 
 const PROJECT_KEYWORDS: Record<string, RegExp> = {
-  p_evergreen: /\bevergreen\b|\bself[- ]paced\b|\bcourse\b/i,
-  p_community: /\bcommunity\b|\bmembership\b/i,
-  p_academy: /\bacademy\b|\bmentorship\b|\bcohort\b|\b90[- ]day\b|\bintake\b|\bdms?\b|\benrol(?:ment|ments)?\b|\bstudents?\b/i,
+  p_evergreen: /\bproduct\b|\bevergreen\b|\bself[- ]paced\b|\bcourse\b/i,
+  p_community: /\bportal\b|\bcommunity\b|\bmembership\b/i,
+  p_academy: /\bsales (?:campaign|pipeline)\b|\blead conversions?\b|\bacademy\b|\bmentorship\b|\bcohort\b|\b90[- ]day\b|\bintake\b|\bdms?\b|\benrol(?:ment|ments)?\b|\bstudents?\b/i,
 };
 
 const ROLE_KEYWORDS: { roleKey: TeamMember["roleKey"]; re: RegExp; why: string }[] = [
-  { roleKey: "dm_qualifier", re: /\bdms?\b|\bconversions?\b|\bqualif|\bdiscovery calls?\b|\bcalls? booked\b|\bleads?\b/i, why: "DM / conversion work sits with the DM qualifier" },
-  { roleKey: "processor", re: /\bpayments?\b|\bcheckout\b|\bcontracts?\b|\binvoices?\b|\brefunds?\b|\benrol|\binstal(?:l)?ments?\b|\bpayment plans?\b/i, why: "Payments and enrolment admin sit with the processor" },
-  { roleKey: "marketing", re: /\blanding page\b|\bsales page\b|\bads?\b|\bcreative\b|\bfunnel\b|\bcopy\b|\bpromo(?:tion)?\b|\bsocial\b|\bwebinar\b/i, why: "Pages, ads and copy sit with the marketing contractor" },
+  { roleKey: "dm_qualifier", re: /\bdms?\b|\bconversions?\b|\bqualif|\bdiscovery calls?\b|\bcalls? booked\b|\bleads?\b/i, why: "Sales owns lead conversion" },
+  { roleKey: "processor", re: /\bpayments?\b|\bcheckout\b|\bcontracts?\b|\binvoices?\b|\brefunds?\b|\benrol|\binstal(?:l)?ments?\b|\bpayment plans?\b/i, why: "Finance handles payments and contracts" },
+  { roleKey: "marketing", re: /\blanding page\b|\bsales page\b|\bads?\b|\bcreative\b|\bfunnel\b|\bcopy\b|\bpromo(?:tion)?\b|\bsocial\b|\bwebinar\b/i, why: "Marketing handles pages, ads and copy" },
   { roleKey: "ops", re: /\bonboarding\b|\bemail sequence\b|\bautomation|\bzap|\bsop\b|\bplatform\b|\bintegration\b|\bemails?\b/i, why: "Onboarding, email and systems sit with operations" },
   { roleKey: "ceo", re: /\brecord\b|\bfilm\b|\bteach\b|\blive call\b|\bvideo\b/i, why: "Only the CEO can record or teach" },
 ];

@@ -88,7 +88,7 @@ export default function DecisionsPage() {
             <form onSubmit={submit} className="space-y-4" noValidate>
               <div>
                 <Label htmlFor="title">Request</Label>
-                <Input id="title" className={cn("mt-1.5", errors.title && "border-danger")} value={form.title} onChange={(e) => set("title", e.target.value)} placeholder="e.g. Student asking for a refund in week 3" />
+                <Input id="title" className={cn("mt-1.5", errors.title && "border-danger")} value={form.title} onChange={(e) => set("title", e.target.value)} placeholder="e.g. Client requesting a refund after a delay" />
                 {errors.title && <p className="mt-1 text-[11px] text-danger">{errors.title}</p>}
               </div>
               <div>
@@ -300,7 +300,7 @@ function HistoryTable() {
                 {(Object.keys(ROUTE_META) as Route[]).filter((r) => r !== target?.result.route).map((r) => <option key={r} value={r}>{ROUTE_META[r].label}</option>)}
               </NativeSelect></div>
             <div><Label htmlFor="ov-reason">Reason</Label>
-              <Textarea id="ov-reason" rows={2} className={cn("mt-1", err && "border-danger")} value={reason} onChange={(e) => { setReason(e.target.value); setErr(""); }} placeholder="e.g. Student is a long-time alum; CEO wants to handle personally" />
+              <Textarea id="ov-reason" rows={2} className={cn("mt-1", err && "border-danger")} value={reason} onChange={(e) => { setReason(e.target.value); setErr(""); }} placeholder="e.g. CEO is already speaking with this client" />
               {err && <p className="mt-1 text-[11px] text-danger">{err}</p>}</div>
           </div>
           <DialogFooter>

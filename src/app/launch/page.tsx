@@ -28,7 +28,7 @@ export default function LaunchPage() {
   return (
     <div>
       <PageHeader eyebrow="Tool 03" title="Launch Operations Dashboard"
-        description={`${COMPANY} is running three launches at once. Edit any task or milestone and the health scores, overdue lists and weekly report update immediately.`}
+        description={`${COMPANY} is tracking three projects. Edit any task or milestone and the health scores, overdue lists and weekly report update immediately.`}
         actions={<AddTaskButton />} />
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-5 animate-fade-up">

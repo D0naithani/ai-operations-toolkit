@@ -24,7 +24,7 @@ describe("classify", () => {
     expect(run({ title: "Book the quarterly offsite venue", financialImpact: 800 })).toMatchObject({ route: "handle", ruleId: "R5" });
   });
   it("R5b: routine in-remit work with a clear domain owner is delegated to them", () => {
-    expect(run({ title: "Renew community platform subscription", financialImpact: 1200 })).toMatchObject({ route: "delegate", ruleId: "R5b", suggestedOwnerId: "m_sarah" });
+    expect(run({ title: "Renew project management software", financialImpact: 1200 })).toMatchObject({ route: "delegate", ruleId: "R5b", suggestedOwnerId: "m_sarah" });
   });
   it("R6: mid-size spend outside remit goes to the domain owner", () => {
     expect(run({ title: "Set up new payment plan option", financialImpact: 3000, withinAuthority: false })).toMatchObject({ route: "delegate", ruleId: "R6", suggestedOwnerId: "m_leo" });

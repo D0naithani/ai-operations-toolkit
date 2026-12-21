@@ -58,7 +58,7 @@ export default function BrainDumpPage() {
         setDraft(data as Extraction);
       }
     } catch (e) {
-      setError(`${(e as Error).message}. You can switch to Demo mode, which needs no API key.`);
+      setError(`${(e as Error).message}. You can switch to the local parser, which needs no API key.`);
     } finally {
       setLoading(false);
     }
@@ -81,7 +81,7 @@ export default function BrainDumpPage() {
             <Label htmlFor="dump">Founder notes</Label>
             <Textarea
               id="dump" disabled={loading} rows={6} value={text} onChange={(e) => { setText(e.target.value); setError(null); }}
-              placeholder="e.g. We need to finalise the academy sales page, check why DM conversions are falling, ask Sarah about the onboarding emails…"
+              placeholder="e.g. We need to finalise the sales campaign landing page, check why lead conversions are falling, ask Sarah about the onboarding emails…"
               className="mt-1.5 resize-y text-[14px]"
               onKeyDown={(e) => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") extract(); }}
             />
@@ -109,7 +109,7 @@ export default function BrainDumpPage() {
         </Card>
 
         <Card className="animate-fade-up [animation-delay:60ms]">
-          <CardHeader className="pb-2"><div><CardTitle>Demo inputs</CardTitle><CardDescription>Fictional notes to try</CardDescription></div></CardHeader>
+          <CardHeader className="pb-2"><div><CardTitle>Sample notes</CardTitle><CardDescription>Fictional notes to try</CardDescription></div></CardHeader>
           <CardContent className="space-y-1.5">
             {DEMO_BRAIN_DUMPS.map((d) => (
               <button key={d.label} disabled={loading} onClick={() => { setText(d.text); setError(null); }}

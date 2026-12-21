@@ -23,6 +23,9 @@ async function journey(browser, width) {
   await page.goto(prefix + "/");
   await page.locator("main h1").waitFor();
   await fits("Home");
+  const main = page.locator("main");
+  const neutral = async () => assert.doesNotMatch(await main.innerText(), /mentorship|academy|evergreen|alumni|enrolment|student|education company/i);
+  await neutral();
   await button("Toggle theme").click();
   await page.getByRole("navigation").getByLabel("Brain Dump").click();
   await page.locator("#dump").fill("short");
@@ -32,8 +35,10 @@ async function journey(browser, width) {
   await button("Extract actions").click();
   await page.getByLabel("Task title").first().fill("Verify launch copy");
   await fits("Review");
+  await neutral();
+  assert.equal(await page.getByLabel("Task title").count(), 5);
   await button("Discard").click();
-  await page.locator("#dump").fill("Sarah will review the community welcome emails tomorrow.");
+  await page.locator("#dump").fill("Sarah will review the client portal welcome emails tomorrow.");
   await button("Extract actions").click();
   await page.getByLabel("Task title").first().fill("Verify launch copy");
   await page.getByRole("button", { name: /^Approve [0-9]/ }).click();
@@ -47,6 +52,15 @@ async function journey(browser, width) {
   console.log(width, "capture and approval passed");
 
   await page.goto(prefix + "/decisions/");
+  await page.locator("#title").waitFor();
+  await neutral();
+  const examples = page.getByLabel("Load demo request");
+  await examples.selectOption({ label: "Client refund after a missed deadline" });
+  await page.getByText("R1", { exact: true }).first().waitFor();
+  await examples.selectOption({ label: "Renew project management software" });
+  await page.getByText("R5b", { exact: true }).first().waitFor();
+  await examples.selectOption({ label: "Fix broken link in onboarding email" });
+  await page.fill("#desc", "");
   await page.fill("#title", "Leadership workshop");
   await page.fill("#fin", "3000");
   await button("Route request").click();
@@ -75,6 +89,7 @@ async function journey(browser, width) {
   await row.getByLabel("Blocker reason").fill("Waiting for design");
   await row.getByLabel("Blocker reason").blur();
   await fits("Tasks");
+  await neutral();
   await button("Add task").click();
   const modal = page.getByRole("dialog");
   await modal.getByRole("button", { name: "Add task" }).click();
@@ -91,6 +106,7 @@ async function journey(browser, width) {
   await fits("Blockers");
   await tab("Weekly report");
   await fits("Report");
+  await neutral();
   await button("Copy").click();
   const download = page.waitForEvent("download");
   await button("Download .md").click();

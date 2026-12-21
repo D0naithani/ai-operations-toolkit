@@ -58,6 +58,29 @@ const browserStorage = {
             .every(field => Array.isArray(record.state[field]))) {
         throw new Error("Invalid saved workspace");
       }
+      // Refresh example descriptions without losing edits, user records or progress.
+      if (record.state.projects.some((p: Project) => p.shortName === "Academy")) {
+        const seed = buildSeed();
+        const saved = record.state;
+        saved.team = seed.team;
+        saved.projects = saved.projects.map((p: Project) => ({
+          ...p, ...seed.projects.find(x => x.id === p.id), launchDate: p.launchDate,
+        }));
+        saved.milestones = saved.milestones.map((m: Milestone) => ({
+          ...m, title: seed.milestones.find(x => x.id === m.id)?.title ?? m.title,
+        }));
+        saved.tasks = saved.tasks.map((t: Task) => {
+          const example = t.source === "seed" && seed.tasks.find(x => x.id === t.id);
+          if (!example) return t;
+          return { ...t, title: example.title,
+            blocker: t.blocker === "Studio slot cancelled; needs a new recording day" ? example.blocker : t.blocker };
+        });
+        saved.decisions = saved.decisions.map((d: Decision) => {
+          const example = d.source === "seed" && seed.decisions.find(x => x.id === d.id);
+          return example ? { ...d, title: example.title, context: example.context } : d;
+        });
+        return JSON.stringify(record);
+      }
       return value;
     } catch { storageFailure(); return null; }
   },

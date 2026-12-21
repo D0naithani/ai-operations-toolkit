@@ -48,7 +48,7 @@ class ParseBrainDump(unittest.TestCase):
         self.x = parse(DEMO_BRAIN_DUMPS[0])
 
     def test_dm_work_routes_to_dm_qualifier(self):
-        t = next(t for t in self.x.tasks if "DM conversions" in t.title and not t.is_follow_up)
+        t = next(t for t in self.x.tasks if "lead conversions" in t.title and not t.is_follow_up)
         self.assertEqual((t.owner_id, t.project_id, t.priority), ("m_maya", "p_academy", "P1"))
 
     def test_ask_is_chief_of_staff_follow_up(self):
@@ -71,17 +71,17 @@ class ParseBrainDump(unittest.TestCase):
         self.assertEqual((t.title, t.owner_id, t.due, t.priority, t.is_follow_up), ("Chase failed payments", "m_leo", "2026-12-22", "P1", False))
 
     def test_pure_decision_is_not_a_task(self):
-        y = parse("Decide whether we run a founding-member discount for alumni.")
+        y = parse("Decide whether we run a renewal discount for existing clients.")
         self.assertEqual(y.tasks, [])
-        self.assertEqual(y.decisions[0].title, "Decide whether to run a founding-member discount for alumni")
+        self.assertEqual(y.decisions[0].title, "Decide whether to run a renewal discount for existing clients")
 
     def test_subordinate_clause_is_not_a_decision(self):
-        y = parse("Set up the evergreen checkout once pricing is approved.")
+        y = parse("Set up the product checkout once pricing is approved.")
         self.assertEqual(y.decisions, [])
         self.assertEqual((y.tasks[0].owner_id, y.tasks[0].project_id), ("m_leo", "p_evergreen"))
 
     def test_stage_dependency(self):
-        y = parse("Finalise the evergreen offer outline by Friday, then set up the evergreen checkout.")
+        y = parse("Finalise the product offer outline by Friday, then set up the product checkout.")
         checkout = next(t for t in y.tasks if "checkout" in t.title)
         outline = next(t for t in y.tasks if "outline" in t.title)
         self.assertIn(outline.temp_id, checkout.depends_on)
@@ -90,7 +90,7 @@ class ParseBrainDump(unittest.TestCase):
         self.assertEqual(parse(DEMO_BRAIN_DUMPS[0]).to_dict(), self.x.to_dict())
 
     def test_similarity(self):
-        self.assertGreaterEqual(similarity("Approve evergreen offer pricing", "Approve evergreen price point"), 0.5)
+        self.assertGreaterEqual(similarity("Approve product pricing", "Approve revised product pricing"), 0.5)
         self.assertEqual(similarity("Record welcome video", "Chase failed payments"), 0)
 
 

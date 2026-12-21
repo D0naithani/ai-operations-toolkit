@@ -39,8 +39,8 @@ describe("extractDeadline", () => {
 describe("parseBrainDump", () => {
   const x = parseBrainDump(EXAMPLE, ctx);
 
-  it("routes DM work to the DM qualifier on the Academy project at P1", () => {
-    const dm = x.tasks.find((t) => /DM conversions/.test(t.title) && !t.isFollowUp)!;
+  it("routes declining conversions to the sales lead at P1", () => {
+    const dm = x.tasks.find((t) => /lead conversions/i.test(t.title) && !t.isFollowUp)!;
     expect(dm).toMatchObject({ ownerId: "m_maya", projectId: "p_academy", priority: "P1" });
   });
 
@@ -66,20 +66,20 @@ describe("parseBrainDump", () => {
   });
 
   it("links later-stage work to earlier-stage work in the same project", () => {
-    const y = parseBrainDump("Finalise the evergreen offer outline by Friday, then set up the evergreen checkout.", ctx);
+    const y = parseBrainDump("Finalise the product offer outline by Friday, then set up the product checkout.", ctx);
     const checkout = y.tasks.find((t) => /checkout/i.test(t.title))!;
     const outline = y.tasks.find((t) => /outline/i.test(t.title))!;
     expect(checkout.dependsOn).toContain(outline.tempId);
   });
 
   it("turns a pure decision into an approval item, not a task", () => {
-    const y = parseBrainDump("Decide whether we run a founding-member discount for alumni.", ctx);
+    const y = parseBrainDump("Decide whether we run a renewal discount for existing clients.", ctx);
     expect(y.tasks).toHaveLength(0);
-    expect(y.decisions[0]).toMatchObject({ title: "Decide whether to run a founding-member discount for alumni", include: true });
+    expect(y.decisions[0]).toMatchObject({ title: "Decide whether to run a renewal discount for existing clients", include: true });
   });
 
   it("does not mistake 'once pricing is approved' for a new decision", () => {
-    const y = parseBrainDump("Set up the evergreen checkout once pricing is approved.", ctx);
+    const y = parseBrainDump("Set up the product checkout once pricing is approved.", ctx);
     expect(y.decisions).toHaveLength(0);
     expect(y.tasks[0]).toMatchObject({ ownerId: "m_leo", projectId: "p_evergreen" });
   });
@@ -102,7 +102,7 @@ describe("parseBrainDump", () => {
 
 describe("similarity", () => {
   it("scores overlapping titles high and unrelated low", () => {
-    expect(similarity("Approve evergreen offer pricing", "Approve evergreen price point")).toBeGreaterThanOrEqual(0.5);
+    expect(similarity("Approve product pricing", "Approve revised product pricing")).toBeGreaterThanOrEqual(0.5);
     expect(similarity("Record welcome video", "Chase failed payments")).toBe(0);
   });
 });
