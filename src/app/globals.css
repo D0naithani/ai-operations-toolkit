@@ -71,3 +71,6 @@
     @apply animate-shimmer rounded-md;
   }
 }
+
+main { overflow-wrap: anywhere; }
+main input, main select { min-width: 0; max-width: 100%; }

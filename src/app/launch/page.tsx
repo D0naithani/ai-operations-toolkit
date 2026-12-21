@@ -199,7 +199,7 @@ function Milestones() {
                 return (
                   <li key={m.id} className="px-4 py-2.5">
                     <p className={cn("text-[13px] font-medium", m.status === "done" && "text-muted-foreground line-through")}>{m.title}</p>
-                    <div className="mt-1.5 flex items-center gap-1.5">
+                    <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
                       <Avatar member={owner} size={18} />
                       <Input type="date" aria-label={`Due date for ${m.title}`} className={cn("h-7 w-[128px] text-xs", late && "border-danger/50 text-danger")} value={m.due}
                         onChange={(e) => e.target.value && updateMilestone(m.id, { due: e.target.value })} />
