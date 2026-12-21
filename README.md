@@ -15,12 +15,16 @@ Tracks milestones, owners, deadlines, overdue work and blockers across three lau
 
 ## Stack
 
-Next.js · TypeScript · Tailwind CSS · Zustand · Zod · Vitest · optional Claude API (server-side)
+- **Web app:** Next.js · TypeScript · Tailwind CSS · optional Claude API (server-side)
+- **Python** (`python/`): brain-dump parser and launch analytics, with a command-line interface
+- **Java** (`java/`): decision & escalation engine, with a command-line interface
+
+The Python and Java engines are tested against the web app's logic and produce the same results.
 
 ## Run locally
 
 ```bash
-npm install
-npm run dev     # http://localhost:3000
-npm test        # unit tests
+npm install && npm run dev                          # web app at http://localhost:3000
+cd python && python -m opstoolkit report            # Python (3.10+)
+cd java && ./test.sh                                # Java (17+)
 ```
