@@ -24,9 +24,3 @@ npm install
 npm run dev     # http://localhost:3000
 npm test        # unit tests
 ```
-
-No API key is needed. Without one, Tool 1 uses a rule-based parser. Add `ANTHROPIC_API_KEY` to `.env.local` to use Claude.
-
----
-
-All company names, people and data are fictional.
