@@ -10,7 +10,6 @@ Three small, working tools for the operational layer between a founder's ideas a
 
 All three run on fictional data for **Lumen Mentorship Co.**, an invented online education company launching a 90-day mentorship academy, an evergreen course and a paid community. **Every tool works without an API key or any paid service.**
 
-![Home](docs/screenshots/00-home.png)
 
 ---
 
@@ -47,7 +46,6 @@ The key is read only in a server route and is never sent to the browser. The **C
 
 Paste unstructured notes. The tool suggests **tasks, owners, priorities, deadlines, dependencies, follow-ups and decisions that need CEO approval**. You edit everything in a review screen and nothing is saved until you approve it. Approved tasks go to an action tracker (status, filters, delete) and to the Launch Ops dashboard. Decisions go to an approval queue (approve, reject, reopen).
 
-![Brain dump review](docs/screenshots/01-brain-dump-review.png)
 
 **Two clearly labelled modes**
 
@@ -81,7 +79,6 @@ Paste unstructured notes. The tool suggests **tasks, owners, priorities, deadlin
 
 Describe an incoming request: financial impact, urgency, business risk, strategic importance (1–5) and whether it sits within the Chief of Staff's delegated authority. The engine routes it to **Handle independently, Delegate, Escalate to CEO or Defer**, shows the rule that fired with its evidence, and suggests an owner.
 
-![Decision engine](docs/screenshots/03-decision-engine.png)
 
 **Rules** (`src/lib/engines/decisionEngine.ts`): ordered, first match wins. Thresholds are **editable in the app** and validated (for example, the CEO threshold can't be below the Chief of Staff limit).
 
@@ -114,7 +111,6 @@ Describe an incoming request: financial impact, urgency, business risk, strategi
 
 A live dashboard for the three fictional launches: milestones, owners, deadlines, overdue work, blockers, project health and a weekly executive report. **Every number recalculates as soon as you change a task or milestone.**
 
-![Launch dashboard](docs/screenshots/04-launch-dashboard.png)
 
 - **KPIs:** milestones complete, overdue tasks, blockers, due in 7 days, pending decisions.
 - **Project health** (`src/lib/engines/launchAnalytics.ts`): overdue milestone = 20 pts, blocked item = 12, overdue task = 8. 15+ is *At risk* and 40+ is *Off track*. The score and its reasons are shown on each card.
@@ -122,10 +118,6 @@ A live dashboard for the three fictional launches: milestones, owners, deadlines
 - **Milestones:** a timeline with a "today" marker, plus editable status and dates for each project.
 - **Overdue & blockers:** one-click *Done* or *Unblock*.
 - **Weekly executive report:** completed this week, behind schedule, blockers, decisions needed and recommended priorities. It is built **only from application state**, with no invented metrics, and can be copied or downloaded as Markdown.
-
-| Milestones & timeline | Weekly report |
-|---|---|
-| ![Milestones](docs/screenshots/05-launch-milestones.png) | ![Weekly report](docs/screenshots/06-weekly-report.png) |
 
 **Try it:** set *Chase 4 failed instalment payments* to **Done** and watch the overdue count, the Academy health card and the weekly report update.
 
