@@ -9,20 +9,43 @@ jobs:
     env:
       NEXT_TELEMETRY_DISABLED: "1"
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
       - run: npm ci
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - name: Export the browser-only portfolio
+        run: |
+          mv src/app/api "$RUNNER_TEMP/api"
+          rm -rf .next
+          NEXT_PUBLIC_PAGES=1 npm run build
+          mkdir -p "$RUNNER_TEMP/site"
+          ln -s "$PWD/out" "$RUNNER_TEMP/site/ai-operations-toolkit"
       - name: Exercise workflows in Chromium
         run: |
           npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund playwright@1.62.1
           "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium
-          npm start -- -H 127.0.0.1 &
-          curl -fsS --retry 15 --retry-connrefused http://127.0.0.1:3000/api/status
-          NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tests/journeys.cjs
+          python3 -m http.server 3000 --bind 127.0.0.1 --directory "$RUNNER_TEMP/site" &
+          curl -fsS --retry 15 --retry-connrefused http://127.0.0.1:3000/ai-operations-toolkit/ -o /dev/null
+          PORTFOLIO_PATH=/ai-operations-toolkit NODE_PATH="$RUNNER_TEMP/browser/node_modules" node tests/journeys.cjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+  publish:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deploy

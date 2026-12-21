@@ -19,7 +19,8 @@ async function journey(browser, width) {
     if (size > width) errors.push(label + " overflow: " + size + " at " + width);
   };
 
-  await page.goto("/");
+  const prefix = process.env.PORTFOLIO_PATH || "";
+  await page.goto(prefix + "/");
   await page.locator("main h1").waitFor();
   await fits("Home");
   await button("Toggle theme").click();
@@ -45,7 +46,7 @@ async function journey(browser, width) {
   await page.getByText("Verify launch copy", { exact: true }).waitFor();
   console.log(width, "capture and approval passed");
 
-  await page.goto("/decisions");
+  await page.goto(prefix + "/decisions/");
   await page.fill("#title", "Leadership workshop");
   await page.fill("#fin", "3000");
   await button("Route request").click();
@@ -68,7 +69,7 @@ async function journey(browser, width) {
   await page.getByText("No request routed yet").waitFor();
   console.log(width, "routing and history passed");
 
-  await page.goto("/launch");
+  await page.goto(prefix + "/launch/");
   const row = page.getByRole("listitem").filter({ hasText: "Verify launch copy" }).first();
   await row.getByLabel("Status").selectOption("blocked");
   await row.getByLabel("Blocker reason").fill("Waiting for design");
@@ -100,6 +101,11 @@ async function journey(browser, width) {
   await page.reload();
   await page.getByText("Launch Operations Dashboard").first().waitFor();
   assert.equal(await page.getByText("Verify launch copy").count(), 0);
+  await page.evaluate(() => localStorage.setItem("ai-ops-toolkit-v1", "{broken"));
+  await page.reload();
+  await page.getByText(/Browser storage is unavailable/).waitFor();
+  await button("Reset demo data").click();
+  await page.getByText(/Browser storage is unavailable/).waitFor({ state: "hidden" });
   console.log(width, "launch and export passed", errors);
   await page.close();
   return errors;

@@ -93,13 +93,13 @@ export default function BrainDumpPage() {
               <div className="inline-flex rounded-md bg-muted p-0.5" role="radiogroup" aria-label="Extraction mode">
                 <button role="radio" disabled={loading} aria-checked={mode === "demo"} onClick={() => setMode("demo")}
                   className={cn("flex items-center gap-1.5 rounded-[5px] px-2.5 py-1 text-xs font-medium text-muted-foreground", mode === "demo" && "bg-card text-foreground shadow-sm")}>
-                  <FlaskConical className="size-3.5" /> Demo mode
+                  <FlaskConical className="size-3.5" /> Local parser
                 </button>
-                <button role="radio" aria-checked={mode === "claude"} disabled={loading || !claudeReady} onClick={() => setMode("claude")}
+                {process.env.NEXT_PUBLIC_PAGES !== "1" && <button role="radio" aria-checked={mode === "claude"} disabled={loading || !claudeReady} onClick={() => setMode("claude")}
                   title={claudeReady ? "" : "Set the server API key and model to enable"}
                   className={cn("flex items-center gap-1.5 rounded-[5px] px-2.5 py-1 text-xs font-medium text-muted-foreground disabled:opacity-50", mode === "claude" && "bg-card text-foreground shadow-sm")}>
                   <Sparkles className="size-3.5" /> Claude {claudeReady ? "" : "(off)"}
-                </button>
+                </button>}
               </div>
               <Button variant="brand" onClick={extract} disabled={loading}>
                 {loading ? <Loader2 className="animate-spin" /> : <Wand2 />} {loading ? "Extracting…" : "Extract actions"}

@@ -250,7 +250,7 @@ function HistoryTable() {
     <Card className="mt-6">
       <CardHeader className="flex-col gap-3 border-b sm:flex-row sm:items-center">
         <div><CardTitle className="flex items-center gap-1.5"><History className="size-3.5" /> Decision history</CardTitle>
-          <CardDescription>{requests.length} routed · {overrides} overridden{requests.length ? ` · ${Math.round(((counts[2].n) / requests.length) * 100)}% reached the CEO` : ""}</CardDescription></div>
+          <CardDescription>{requests.length} routed · {overrides} overridden{requests.length ? ` · ${Math.round(((counts[2].n) / requests.length) * 100)}% flagged for CEO review` : ""}</CardDescription></div>
         <div className="flex flex-wrap gap-1.5">{counts.map(({ r, n }) => <span key={r} className="flex items-center gap-1 text-xs"><RouteBadge route={r} /><span className="tabular text-muted-foreground">{n}</span></span>)}</div>
       </CardHeader>
       {requests.length ? (

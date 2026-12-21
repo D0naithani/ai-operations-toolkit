@@ -318,7 +318,7 @@ export function parseBrainDump(text: string, ctx: ParseContext): Extraction {
       decisions.push({
         tempId: `d${i + 1}`, title: dTitle,
         context: `Raised in brain dump: “${clause.trim()}”.`,
-        projectId, needBy: deadline ? addDays(deadline.due, -1) : addDays(ref, 5),
+        projectId, needBy: deadline?.due ?? null,
         include: !existing,
       });
       if (existing) warnings.push(`Decision “${dTitle}” matches an open decision already on the CEO list (“${existing.title}”), so it is unticked to avoid a duplicate.`);

@@ -16,11 +16,11 @@ const TOOLS = [
   {
     href: "/decisions", n: "02", icon: Scale, title: "CEO Decision & Escalation Engine",
     problem: "Everything lands on the CEO's desk because nobody has written down what can be handled without her.",
-    does: "Routes each request to Handle, Delegate, Escalate or Defer using a configurable authority policy, explains every call, and keeps an override history.",
+    does: "Routes each request to Handle, Delegate, Escalate or Defer using a configurable authority policy, explains every call, and records the reason for each active override.",
   },
   {
     href: "/launch", n: "03", icon: LayoutDashboard, title: "Launch Operations Dashboard",
-    problem: "Three launches running at once; slipping milestones and blockers are only noticed when it's too late.",
+    problem: "With three launches running at once, it is easy to miss a milestone or overlook a blocker.",
     does: "Tracks milestones, owners, deadlines, overdue work and blockers, scores project health transparently, and writes a weekly executive report from live data.",
   },
 ];
@@ -39,8 +39,8 @@ export default function Home() {
   return (
     <div>
       <section className="animate-fade-up pb-10 pt-6">
-        <Badge variant="outline" className="mb-4">Portfolio project · Chief of Staff / Founder&apos;s Office / AI Operations</Badge>
-        <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">Three small tools for the operational work between a founder&apos;s idea and its execution.</h1>
+        <Badge variant="outline" className="mb-4 whitespace-normal leading-snug">Diva Naithani · Chief of Staff / AI Operations</Badge>
+        <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">From founder notes to launch decisions.</h1>
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
           Built around a fictional online education company, <span className="text-foreground">{COMPANY}</span>, launching a mentorship academy, an evergreen course and a paid community. Every tool works without a paid API.
         </p>
@@ -48,7 +48,7 @@ export default function Home() {
           {status === null ? <span className="skeleton h-5 w-40" /> : status.claudeConfigured ? (
             <Badge variant="brand"><Sparkles /> Claude configured on the server ({status.model})</Badge>
           ) : (
-            <Badge variant="warning"><FlaskConical /> Demo mode: live extraction disabled, so a rule-based parser stands in for AI</Badge>
+            <Badge variant="warning"><FlaskConical /> Local extraction · rule-based</Badge>
           )}
           {stats.map((s) => <Badge key={s} variant="outline" className="tabular">{s}</Badge>)}
         </div>
@@ -74,9 +74,9 @@ export default function Home() {
 
       <section className="mt-10 grid gap-3 rounded-xl border bg-subtle p-5 text-[13px] sm:grid-cols-3">
         {[
-          ["Human in the loop", "AI output is always a suggestion: nothing is saved until you review and approve it."],
+          ["Human in the loop", "You review and approve suggestions before they reach the tracker."],
           ["Transparent logic", "Routing rules and health scores are written down and shown next to every result."],
-          ["Honest labelling", "Simulated and live AI results are labelled. No external integrations are claimed."],
+          ["Data privacy", "The local parser works in your browser. Only use fictional notes in this portfolio."],
         ].map(([h, p]) => (
           <div key={h} className="flex gap-2.5">
             <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-success" />

@@ -15,4 +15,10 @@ const nextConfig = {
     ];
   },
 };
-export default nextConfig;
+const pages = process.env.NEXT_PUBLIC_PAGES === "1";
+export default pages ? {
+  reactStrictMode: true,
+  output: "export",
+  basePath: "/ai-operations-toolkit",
+  trailingSlash: true,
+} : nextConfig;

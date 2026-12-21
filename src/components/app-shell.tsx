@@ -45,12 +45,25 @@ function ResetButton() {
 }
 
 function Hydrate({ children }: { children: React.ReactNode }) {
+  const [memoryOnly, setMemoryOnly] = React.useState(false);
+  const [revision, setRevision] = React.useState(0);
   const [ready, setReady] = React.useState(false);
   React.useEffect(() => {
+    const failed = () => setMemoryOnly(true);
+    const reset = () => { setMemoryOnly(false); setRevision(n => n + 1); };
+    window.addEventListener("toolkit-storage-error", failed);
+    window.addEventListener("toolkit-reset", reset);
     Promise.resolve(useStore.persist.rehydrate()).finally(() => setReady(true));
+    return () => {
+      window.removeEventListener("toolkit-storage-error", failed);
+      window.removeEventListener("toolkit-reset", reset);
+    };
   }, []);
   if (!ready) return <div className="space-y-3 py-2"><div className="skeleton h-8 w-64" /><div className="skeleton h-4 w-full max-w-sm" /><div className="skeleton mt-6 h-64 w-full" /></div>;
-  return <>{children}</>;
+  return <React.Fragment key={revision}>
+    {memoryOnly && <p role="alert" className="mb-4 text-sm text-danger">Browser storage is unavailable or unreadable. Changes will be lost on refresh. Reset to replace saved data and retry.</p>}
+    {children}
+  </React.Fragment>;
 }
 
 export function AppShell({ children }: { children: React.ReactNode }) {

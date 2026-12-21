@@ -121,3 +121,8 @@ it("distinguishes recipients from owners and keeps the subject of joined verbs",
   expect(parseBrainDump("Sarah will send invoices and update the dashboard by Friday", ctx)
     .tasks.map(t => t.ownerId)).toEqual(["m_sarah", "m_sarah"]);
 });
+
+it("keeps a decision's stated deadline and leaves missing dates open", () => {
+  expect(parseBrainDump("Decide whether to run a discount by Friday", ctx).decisions[0].needBy).toBe("2026-12-25");
+  expect(parseBrainDump("Decide whether to run a discount", ctx).decisions[0].needBy).toBeNull();
+});

@@ -40,12 +40,46 @@ const fresh = () => {
 
 const stamp = (status: string | undefined, prev?: string) => (status === "done" ? prev ?? new Date().toISOString() : undefined);
 
+// Storage may be unavailable in a private window or full. Keep the session usable
+// and avoid overwriting unreadable data until an explicit reset.
+let writable = true;
+function storageFailure() {
+  writable = false;
+  if (typeof window !== "undefined") window.dispatchEvent(new Event("toolkit-storage-error"));
+}
+const browserStorage = {
+  getItem(key: string) {
+    try {
+      const value = localStorage.getItem(key);
+      if (value === null) return null;
+      const record = JSON.parse(value);
+      if (record?.version !== 1 || !record.state?.policy ||
+          !["tasks", "milestones", "requests", "team", "projects", "decisions"]
+            .every(field => Array.isArray(record.state[field]))) {
+        throw new Error("Invalid saved workspace");
+      }
+      return value;
+    } catch { storageFailure(); return null; }
+  },
+  setItem(key: string, value: string) {
+    if (!writable) return;
+    try { localStorage.setItem(key, value); } catch { storageFailure(); }
+  },
+  removeItem(key: string) {
+    try { localStorage.removeItem(key); } catch { storageFailure(); }
+  },
+};
+
 export const useStore = create<State>()(
   persist(
     (set, get) => ({
       ...fresh(),
 
-      resetAll: () => set(fresh()),
+      resetAll: () => {
+        writable = true;
+        window.dispatchEvent(new Event("toolkit-reset"));
+        set(fresh());
+      },
 
       approveExtraction: (x) => {
         const idMap = new Map<string, string>();
@@ -118,6 +152,6 @@ export const useStore = create<State>()(
           }),
         })),
     }),
-    { name: "ai-ops-toolkit-v1", version: 1, storage: createJSONStorage(() => localStorage), skipHydration: true }
+    { name: "ai-ops-toolkit-v1", version: 1, storage: createJSONStorage(() => browserStorage), skipHydration: true }
   )
 );

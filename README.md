@@ -1,5 +1,7 @@
 # AI Operations Toolkit
 
+[Open the interactive portfolio](https://d0naithani.github.io/ai-operations-toolkit/)
+
 Three compact tools for Chief of Staff, Founder's Office and AI Operations work, built around a fictional online education company.
 
 ## Tools
@@ -20,13 +22,7 @@ Next.js · TypeScript · Tailwind CSS · Zustand · Zod · Vitest · optional Cl
 ## Run locally
 
 ```bash
-npm install
+npm ci         # Node.js 24
 npm run dev     # http://localhost:3000
 npm test        # unit tests
 ```
-
-No API key is needed. Without one, Tool 1 uses a rule-based parser. Add `ANTHROPIC_API_KEY` to `.env.local` to use Claude.
-
----
-
-All company names, people and data are fictional.
