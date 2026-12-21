@@ -49,7 +49,7 @@ function Hydrate({ children }: { children: React.ReactNode }) {
   React.useEffect(() => {
     Promise.resolve(useStore.persist.rehydrate()).finally(() => setReady(true));
   }, []);
-  if (!ready) return <div className="space-y-3 py-2"><div className="skeleton h-8 w-64" /><div className="skeleton h-4 w-96" /><div className="skeleton mt-6 h-64 w-full" /></div>;
+  if (!ready) return <div className="space-y-3 py-2"><div className="skeleton h-8 w-64" /><div className="skeleton h-4 w-full max-w-sm" /><div className="skeleton mt-6 h-64 w-full" /></div>;
   return <>{children}</>;
 }
 
@@ -60,7 +60,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <ToastProvider>
         <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur-md">
           <div className="mx-auto flex h-12 max-w-6xl items-center gap-2 px-4 sm:px-6">
-            <Link href="/" className="mr-3 flex items-center gap-2 text-[13px] font-semibold tracking-tight">
+            <Link href="/" aria-label="Home" className="mr-3 flex items-center gap-2 text-[13px] font-semibold tracking-tight">
               <span className="flex size-6 items-center justify-center rounded-md bg-primary text-primary-foreground"><Boxes className="size-3.5" /></span>
               <span className="hidden sm:inline">AI Operations Toolkit</span>
             </Link>
@@ -68,7 +68,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               {TOOLS.map((t) => {
                 const active = path?.startsWith(t.href);
                 return (
-                  <Link key={t.href} href={t.href} className={cn("flex items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 py-1.5 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground", active && "bg-accent text-foreground font-medium")}>
+                  <Link key={t.href} aria-label={t.label} aria-current={active ? "page" : undefined} href={t.href} className={cn("flex items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 py-1.5 text-[13px] text-muted-foreground transition-colors hover:bg-accent hover:text-foreground", active && "bg-accent text-foreground font-medium")}>
                     <t.icon className="size-3.5" /> <span className="hidden min-[480px]:inline">{t.label}</span>
                   </Link>
                 );
@@ -80,7 +80,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </header>
         <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6"><Hydrate>{children}</Hydrate></main>
         <footer className="mx-auto max-w-6xl px-4 pb-8 text-[11px] text-muted-foreground sm:px-6">
-          Portfolio project · all companies, people and figures are fictional · data is stored only in this browser.
+          Portfolio project · all companies, people and figures are fictional · records are saved in this browser. Optional Claude extraction sends context to Anthropic.
         </footer>
       </ToastProvider>
     </TooltipProvider>

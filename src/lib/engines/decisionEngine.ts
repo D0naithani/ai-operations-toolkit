@@ -3,12 +3,12 @@
  * Ordered, transparent rules driven by a configurable Policy. First match wins.
  * Every classification returns the rule that fired plus the evidence behind it.
  */
-import type { Classification, Policy, RequestInput, Route, TeamMember } from "../types";
+import type { Classification, ClassifiedRequest, Policy, RequestInput, Route, TeamMember } from "../types";
 
 export const ROUTE_META: Record<Route, { label: string; description: string; tone: "success" | "brand" | "danger" | "default" }> = {
   handle: { label: "Handle independently", description: "Chief of Staff resolves it and reports it in the weekly update.", tone: "success" },
-  delegate: { label: "Delegate", description: "Assigned to the team member who owns the domain.", tone: "brand" },
-  escalate: { label: "Escalate to CEO", description: "Goes on the CEO's decision list with options and a recommendation.", tone: "danger" },
+  delegate: { label: "Delegate", description: "Route to the domain owner for review. Delegation does not authorize spending.", tone: "brand" },
+  escalate: { label: "Escalate to CEO", description: "Prepare options and a recommendation for the CEO.", tone: "danger" },
   defer: { label: "Defer", description: "Parked for the monthly review, or dropped.", tone: "default" },
 };
 
@@ -27,11 +27,11 @@ export const RULES: RuleDef[] = [
   { id: "R3", route: "escalate", label: (p) => `Strategic importance ≥ ${p.strategicEscalation}/5 and outside delegated authority`, test: (r, p) => r.strategic >= p.strategicEscalation && !r.withinAuthority },
   { id: "R4", route: "defer", label: (p) => `Strategic ≤ 2, urgency ≤ 2, risk ≤ 2 and under ${fmtMoney(p.deferMaxSpend, p)}`, test: (r, p) => r.strategic <= 2 && r.urgency <= 2 && r.businessRisk <= 2 && r.financialImpact < p.deferMaxSpend },
   { id: "R5", route: "handle", label: (p) => `Within delegated authority and up to ${fmtMoney(p.cosSpendLimit, p)}`, test: (r, p) => r.withinAuthority && r.financialImpact <= p.cosSpendLimit },
-  { id: "R6", route: "delegate", label: () => "Clear domain owner in the team, below the CEO threshold", test: () => true },
+  { id: "R6", route: "delegate", label: () => "Clear domain owner in the team, at or below the CEO threshold", test: () => true },
 ];
 
 const DOMAIN: { roleKey: TeamMember["roleKey"]; re: RegExp }[] = [
-  { roleKey: "dm_qualifier", re: /\bdms?\b|conversion|qualif|discovery call|\blead/i },
+  { roleKey: "dm_qualifier", re: /\bdms?\b|conversion|qualif|discovery call|\bleads?\b/i },
   { roleKey: "processor", re: /payment|checkout|contract|invoice|refund|enrol|instal|chargeback/i },
   { roleKey: "marketing", re: /landing|sales page|\bads?\b|creative|funnel|\bcopy\b|promo|social|webinar|podcast|affiliate/i },
   { roleKey: "ops", re: /onboarding|email|automation|\bsop\b|platform|integration|\btool|software|subscription|community|\blink\b/i },
@@ -58,9 +58,11 @@ export function classify(r: RequestInput, policy: Policy, team: TeamMember[]): C
     ruleLabel = `${ruleLabel}; routine work in ${owner.name}'s domain, so it is delegated`;
   }
   if (rule.id === "R6" && !owner) {
-    route = r.withinAuthority ? "handle" : "escalate";
+    route = "escalate";
     ruleId = r.withinAuthority ? "R6b" : "R6c";
-    ruleLabel = r.withinAuthority ? "No team owner for this domain, within delegated authority" : "Outside delegated authority and no team owner for this domain";
+    ruleLabel = r.withinAuthority
+      ? "Above the Chief of Staff spending limit with no domain owner"
+      : "Outside delegated authority and no team owner for this domain";
   }
 
   const reasons = [
@@ -82,4 +84,14 @@ export function validatePolicy(p: Policy): string[] {
   if (!(p.ceoThreshold >= p.cosSpendLimit)) errs.push("CEO threshold must be at least the Chief of Staff limit.");
   if (!(p.deferMaxSpend <= p.cosSpendLimit)) errs.push("Defer limit cannot exceed the Chief of Staff limit.");
   return errs;
+}
+
+export function effectiveOwner(request: ClassifiedRequest, team: TeamMember[]) {
+  if (!request.override) return team.find(m => m.id === request.result.suggestedOwnerId);
+  switch (request.override.route) {
+    case "handle": return team.find(m => m.roleKey === "cos");
+    case "escalate": return team.find(m => m.roleKey === "ceo");
+    case "defer": return null;
+    case "delegate": return suggestOwner(request.title + " " + request.description, team);
+  }
 }

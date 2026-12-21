@@ -72,3 +72,9 @@ describe("weeklyReport", () => {
     expect(r2.behind.length).toBe(r.behind.length - 1);
   });
 });
+
+it("excludes future completions from the rolling window", () => {
+  const seed = buildSeed(REF);
+  const tasks = [{ ...seed.tasks[0], status: "done" as const, completedAt: new Date(NOW + 1000).toISOString() }];
+  expect(weeklyReport({ ...seed, tasks, milestones: [], ref: REF, now: NOW }).completed).toEqual([]);
+});

@@ -2,7 +2,7 @@
 import * as React from "react";
 import { ArrowRight, Check, CircleDot, History, Pencil, RefreshCw, Settings2, Trash2, Undo2 } from "lucide-react";
 import { useStore } from "@/lib/store";
-import { classify, fmtMoney, ROUTE_META, RULES, validatePolicy } from "@/lib/engines/decisionEngine";
+import { classify, effectiveOwner, fmtMoney, ROUTE_META, RULES, validatePolicy } from "@/lib/engines/decisionEngine";
 import { requestInputSchema } from "@/lib/schemas";
 import { DEMO_REQUESTS } from "@/lib/seed";
 import { timeAgo } from "@/lib/dates";
@@ -47,11 +47,10 @@ export default function DecisionsPage() {
   const toast = useToast();
   const [form, setForm] = React.useState<RequestInput>(EMPTY);
   const [errors, setErrors] = React.useState<Record<string, string>>({});
-  const [latest, setLatest] = React.useState<ClassifiedRequest | null>(null);
   const set = <K extends keyof RequestInput>(k: K, v: RequestInput[K]) => { setForm((f) => ({ ...f, [k]: v })); setErrors((e) => ({ ...e, [k]: "" })); };
 
   // Live preview as the user types: same function as the saved result.
-  const preview = form.title.trim().length >= 3 ? classify(form, policy, team) : null;
+  const preview = requestInputSchema.safeParse(form).success ? classify(form, policy, team) : null;
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -63,7 +62,6 @@ export default function DecisionsPage() {
       return;
     }
     const saved = submitRequest(v.data as RequestInput);
-    setLatest(saved);
     setForm(EMPTY);
     toast(`Routed: ${ROUTE_META[saved.result.route].label}`);
   };
@@ -121,7 +119,7 @@ export default function DecisionsPage() {
                 <ScorePicker label="Business risk" hint="brand, legal, client" value={form.businessRisk} onChange={(v) => set("businessRisk", v)} />
                 <ScorePicker label="Strategic" hint="1 trivial · 5 core" value={form.strategic} onChange={(v) => set("strategic", v)} />
               </div>
-              <div className="flex items-center justify-between gap-3 border-t pt-4">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t pt-4">
                 <p className="text-xs text-muted-foreground">
                   {preview ? <>Live preview: <RouteBadge route={preview.route} /> <span className="font-mono">{preview.ruleId}</span></> : "Enter a request to preview the routing."}
                 </p>
@@ -132,7 +130,7 @@ export default function DecisionsPage() {
         </Card>
 
         <div className="space-y-4">
-          <ResultCard req={latest ?? requests[0] ?? null} />
+          <ResultCard req={requests[0] ?? null} />
           <PolicyCard />
         </div>
       </div>
@@ -146,7 +144,7 @@ function ResultCard({ req }: { req: ClassifiedRequest | null }) {
   const team = useStore((s) => s.team);
   if (!req) return <Card className="animate-fade-up"><CardContent className="pt-5"><EmptyState icon={<CircleDot />} title="No request routed yet" description="Load a demo request or describe your own." /></CardContent></Card>;
   const route = req.override?.route ?? req.result.route;
-  const owner = team.find((m) => m.id === req.result.suggestedOwnerId);
+  const owner = effectiveOwner(req, team);
   return (
     <Card className={cn("animate-fade-up border-l-4", route === "escalate" ? "border-l-danger" : route === "handle" ? "border-l-success" : route === "delegate" ? "border-l-brand" : "border-l-muted-foreground/40")} key={req.id}>
       <CardHeader className="pb-2">
@@ -159,11 +157,12 @@ function ResultCard({ req }: { req: ClassifiedRequest | null }) {
       <CardContent className="space-y-3 text-[13px]">
         <p className="text-muted-foreground">{ROUTE_META[route].description}</p>
         <div className="rounded-md bg-muted px-3 py-2">
-          <p className="text-[11px] font-medium text-muted-foreground">Rule fired</p>
+          <p className="text-[11px] font-medium text-muted-foreground">Original routing rule</p>
           <p className="mt-0.5"><span className="font-mono text-xs">{req.result.ruleId}</span> · {req.result.ruleLabel}</p>
         </div>
-        <ul className="space-y-1 text-xs text-muted-foreground">{req.result.reasons.map((r) => <li key={r} className="flex gap-1.5"><Check className="mt-0.5 size-3 shrink-0" />{r}</li>)}</ul>
+        <ul className="space-y-1 text-xs text-muted-foreground">{req.result.reasons.filter(r => !req.override || !r.startsWith("Suggested owner:")).map((r) => <li key={r} className="flex gap-1.5"><Check className="mt-0.5 size-3 shrink-0" />{r}</li>)}</ul>
         {owner && <p className="flex items-center gap-1.5 text-xs">Owner: <Avatar member={owner} size={18} /> {owner.name}</p>}
+        {route === "delegate" && !owner && <p>Choose a domain owner before handing off.</p>}
         {req.override && <p className="rounded-md border border-warning/30 bg-warning/5 px-3 py-2 text-xs">Overridden from <b>{ROUTE_META[req.result.route].label}</b>: “{req.override.reason}”</p>}
       </CardContent>
     </Card>
@@ -263,7 +262,7 @@ function HistoryTable() {
             </tr></thead>
             <tbody className="divide-y">
               {requests.map((q) => {
-                const owner = team.find((m) => m.id === q.result.suggestedOwnerId);
+                const owner = effectiveOwner(q, team);
                 return (
                   <tr key={q.id} className="align-top">
                     <td className="max-w-xs px-5 py-2.5"><p className="font-medium">{q.title}</p><p className="mt-0.5 text-[11px] text-muted-foreground">{q.result.ruleId}: {q.result.ruleLabel}</p>
@@ -279,7 +278,7 @@ function HistoryTable() {
                       {q.override
                         ? <Button size="sm" variant="ghost" onClick={() => clearOverride(q.id)}><Undo2 /> Undo</Button>
                         : <Button size="sm" variant="ghost" onClick={() => { setTarget(q); setRoute(q.result.route === "escalate" ? "delegate" : "escalate"); setReason(""); setErr(""); }}><Pencil /> Override</Button>}
-                      <Button size="icon-sm" variant="ghost" aria-label="Delete" onClick={() => deleteRequest(q.id)}><Trash2 /></Button>
+                      <Button size="icon-sm" variant="ghost" aria-label="Delete" onClick={() => { if (confirm("Delete this request and its override?")) deleteRequest(q.id); }}><Trash2 /></Button>
                     </td>
                   </tr>
                 );

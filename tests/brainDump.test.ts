@@ -106,3 +106,18 @@ describe("similarity", () => {
     expect(similarity("Record welcome video", "Chase failed payments")).toBe(0);
   });
 });
+
+it("handles explicit years, calendar boundaries and invalid dates", () => {
+  expect(extractDeadline("by February 31", REF)).toBeNull();
+  expect(extractDeadline("by 2027-02-29", REF)).toBeNull();
+  expect(extractDeadline("by 2028-02-29", REF)?.due).toBe("2028-02-29");
+  expect(extractDeadline("before tomorrow", REF)?.due).toBe(REF);
+  const [task] = parseBrainDump("Send invoice by January 6, 2028", ctx).tasks;
+  expect(task).toMatchObject({ title: "Send invoice", due: "2028-01-06" });
+});
+
+it("distinguishes recipients from owners and keeps the subject of joined verbs", () => {
+  expect(parseBrainDump("Send the draft to Sarah tomorrow", ctx).tasks[0].ownerId).not.toBe("m_sarah");
+  expect(parseBrainDump("Sarah will send invoices and update the dashboard by Friday", ctx)
+    .tasks.map(t => t.ownerId)).toEqual(["m_sarah", "m_sarah"]);
+});

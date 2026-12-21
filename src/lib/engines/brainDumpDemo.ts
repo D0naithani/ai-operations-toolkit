@@ -55,11 +55,22 @@ interface DeadlineHit { due: ISODate; phrase: string; why: string }
 export function extractDeadline(text: string, ref: ISODate = today()): DeadlineHit | null {
   const lower = text.toLowerCase();
   let m: RegExpMatchArray | null;
+  const valid = (iso: string) => {
+    const date = new Date(iso + "T00:00:00Z");
+    return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === iso;
+  };
+  const explicit = lower.match(/\b(by|before|on)?\s*(\d{4}-\d{2}-\d{2})\b/);
+  if (explicit) {
+    if (!valid(explicit[2])) return null;
+    const due = explicit[1] === "before" ? addDays(explicit[2], -1) : explicit[2];
+    return { due, phrase: explicit[0], why: `“${explicit[0].trim()}” → ${due}` };
+  }
 
   if ((m = lower.match(/\b(by|before|on|for|until)?\s*(today|tonight|eod|end of (?:the )?day)\b/)))
     return { due: ref, phrase: m[0], why: `“${m[0].trim()}” → today` };
   if ((m = lower.match(/\b(by|before|on|for)?\s*tomorrow\b/)))
-    return { due: addDays(ref, 1), phrase: m[0], why: `“${m[0].trim()}” → tomorrow` };
+    return m[1] === "before" ? { due: ref, phrase: m[0], why: "Before tomorrow means today" } :
+      { due: addDays(ref, 1), phrase: m[0], why: `“${m[0].trim()}” → tomorrow` };
   if ((m = lower.match(/\b(by|before)?\s*(?:the )?end of (?:the |this )?week\b|\bthis week\b/)))
     return { due: nextWeekday(5, ref, true), phrase: m[0], why: `“${m[0].trim()}” → this Friday` };
   if ((m = lower.match(/\b(by|before|for)?\s*next week\b/)))
@@ -79,9 +90,12 @@ export function extractDeadline(text: string, ref: ISODate = today()): DeadlineH
   if (monthDay) {
     const dayNum = Number(/\d/.test(monthDay[2]) ? monthDay[2] : monthDay[3]);
     const mon = MONTHS.indexOf((/\d/.test(monthDay[2]) ? monthDay[3] : monthDay[2]).slice(0, 3));
-    const refYear = Number(ref.slice(0, 4));
+    const year = lower.slice(monthDay.index! + monthDay[0].length).match(/^,?\s+(\d{4})\b/);
+    const refYear = Number(year?.[1] ?? ref.slice(0, 4));
     let iso = `${refYear}-${String(mon + 1).padStart(2, "0")}-${String(dayNum).padStart(2, "0")}`;
-    if (iso < ref) iso = `${refYear + 1}${iso.slice(4)}`;
+    if (!year && iso < ref) iso = `${refYear + 1}${iso.slice(4)}`;
+    if (!valid(iso)) return null;
+    if (year) monthDay[0] += year[0];
     if (monthDay[1] === "before") iso = addDays(iso, -1);
     return { due: iso, phrase: monthDay[0], why: `“${monthDay[0].trim()}” → ${iso}` };
   }
@@ -118,12 +132,15 @@ export function splitClauses(text: string): string[] {
   for (const sentence of sentences) {
     const parts = sentence.split(/(,\s*(?:and\s+|then\s+|also\s+|plus\s+)?|\s+and\s+(?:then\s+|also\s+)?|\s+then\s+|\s+also\s+|\s+plus\s+)/i);
     let current = parts[0] ?? "";
+    let speaker = current.match(SUBJECT)?.[0];
     for (let i = 1; i < parts.length; i += 2) {
       const sep = parts[i];
       const next = parts[i + 1] ?? "";
       if (startsWithVerb(stripFillers(next))) {
         out.push(current);
-        current = next;
+        const nextSubject = next.match(SUBJECT)?.[0];
+        if (nextSubject) speaker = nextSubject;
+        current = speaker && !nextSubject && startsWithVerb(next) ? speaker + next : next;
       } else {
         current = current + sep + next;
       }
@@ -239,7 +256,7 @@ export function parseBrainDump(text: string, ctx: ParseContext): Extraction {
     } else if (isFollowUp) {
       ownerId = cos;
       reasons.push(named ? `Follow-up with ${named.name}: Chief of Staff owns the chase` : "Follow-up: Chief of Staff owns the chase");
-    } else if (named) {
+    } else if (named && !new RegExp("\\b(?:to|for|from)\\s+" + named.name.split(" ")[0] + "\\b", "i").test(clause)) {
       ownerId = named.id;
       reasons.push(`Owner: ${named.name} is named directly`);
     } else if (isDecision) {

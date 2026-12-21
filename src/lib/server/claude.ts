@@ -2,8 +2,8 @@ import "server-only";
 
 /** Server-only Claude client. The API key never leaves the server. */
 export const claudeConfig = () => ({
-  apiKey: process.env.ANTHROPIC_API_KEY?.trim() || null,
-  model: process.env.ANTHROPIC_MODEL?.trim() || "claude-sonnet-5-5",
+  apiKey: process.env.ANTHROPIC_MODEL?.trim() ? process.env.ANTHROPIC_API_KEY?.trim() || null : null,
+  model: process.env.ANTHROPIC_MODEL?.trim() || "",
 });
 
 export class ClaudeError extends Error {
@@ -17,7 +17,7 @@ export async function callClaudeTool<T = unknown>(opts: {
   maxTokens?: number;
 }): Promise<{ input: T; model: string }> {
   const { apiKey, model } = claudeConfig();
-  if (!apiKey) throw new ClaudeError("Claude API key not configured", 503);
+  if (!apiKey) throw new ClaudeError("Claude key or model not configured", 503);
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 45_000);
@@ -28,7 +28,7 @@ export async function callClaudeTool<T = unknown>(opts: {
       headers: { "content-type": "application/json", "x-api-key": apiKey, "anthropic-version": "2023-06-01" },
       body: JSON.stringify({
         model,
-        max_tokens: opts.maxTokens ?? 2000,
+        max_tokens: opts.maxTokens ?? 6000,
         system: opts.system,
         tools: [opts.tool],
         tool_choice: { type: "tool", name: opts.tool.name },
@@ -41,7 +41,7 @@ export async function callClaudeTool<T = unknown>(opts: {
     }
     const data = await res.json();
     const block = data?.content?.find((b: { type: string }) => b.type === "tool_use");
-    if (!block?.input) throw new ClaudeError("Claude returned no structured output");
+    if (data?.stop_reason === "max_tokens" || block?.name !== opts.tool.name || !block?.input) throw new ClaudeError("Claude returned no structured output");
     return { input: block.input as T, model: data.model ?? model };
   } catch (e) {
     if (e instanceof ClaudeError) throw e;
@@ -51,12 +51,12 @@ export async function callClaudeTool<T = unknown>(opts: {
   }
 }
 
-// Minimal per-IP rate limit (in-memory; fine for a single-instance demo).
-const hits = new Map<string, number[]>();
-export function rateLimited(ip: string, limit = 10, windowMs = 60_000): boolean {
+// Single-user portfolio. Bound memory and total paid calls per process.
+let hits: number[] = [];
+export function rateLimited(limit = 10, windowMs = 60_000): boolean {
   const now = Date.now();
-  const recent = (hits.get(ip) ?? []).filter((t) => now - t < windowMs);
-  recent.push(now);
-  hits.set(ip, recent);
-  return recent.length > limit;
+  hits = hits.filter(t => now - t < windowMs);
+  if (hits.length >= limit) return true;
+  hits.push(now);
+  return false;
 }

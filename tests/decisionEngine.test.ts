@@ -67,3 +67,11 @@ describe("request input validation", () => {
     expect(requestInputSchema.safeParse(base).success).toBe(true);
   });
 });
+
+it("respects the spending cap even when the form says within authority", () => {
+  expect(run({ financialImpact: 2000 }).route).toBe("handle");
+  for (const financialImpact of [2000.01, 3000, 5000]) {
+    expect(run({ financialImpact, title: "Leadership workshop" }))
+      .toMatchObject({ ruleId: "R6b", route: "escalate", suggestedOwnerId: "m_ceo" });
+  }
+});

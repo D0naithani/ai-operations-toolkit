@@ -31,9 +31,12 @@ export default function BrainDumpPage() {
   const [tab, setTab] = React.useState("tracker");
 
   const extract = async () => {
+    if (loading) return;
     setError(null);
     const v = brainDumpSchema.safeParse({ text });
     if (!v.success) { setError(v.error.issues[0].message); return; }
+    if (draft && !confirm("Replace the current review and any unsaved edits?")) return;
+    setDraft(null);
     setLoading(true);
     try {
       if (mode === "demo") {
@@ -47,7 +50,7 @@ export default function BrainDumpPage() {
             text: v.data.text, today: today(),
             team: team.map(({ id, name, role }) => ({ id, name, role })),
             projects: projects.map(({ id, name }) => ({ id, name })),
-            openTasks: tasks.filter((t) => t.status !== "done").map(({ id, title }) => ({ id, title })),
+            openTasks: tasks.filter((t) => t.status !== "done").slice(0, 60).map(({ id, title }) => ({ id, title: title.slice(0, 160) })),
           }),
         });
         const data = await res.json();
@@ -74,9 +77,10 @@ export default function BrainDumpPage() {
       <div className="grid gap-4 lg:grid-cols-[1fr_300px]">
         <Card className="animate-fade-up">
           <CardContent className="pt-5">
+            {mode === "claude" && <p className="mb-3 text-xs">Claude receives your notes, team, projects and up to 60 open task titles. Use fictional data only.</p>}
             <Label htmlFor="dump">Founder notes</Label>
             <Textarea
-              id="dump" rows={6} value={text} onChange={(e) => { setText(e.target.value); setError(null); }}
+              id="dump" disabled={loading} rows={6} value={text} onChange={(e) => { setText(e.target.value); setError(null); }}
               placeholder="e.g. We need to finalise the academy sales page, check why DM conversions are falling, ask Sarah about the onboarding emails…"
               className="mt-1.5 resize-y text-[14px]"
               onKeyDown={(e) => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") extract(); }}
@@ -87,14 +91,14 @@ export default function BrainDumpPage() {
             </div>
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
               <div className="inline-flex rounded-md bg-muted p-0.5" role="radiogroup" aria-label="Extraction mode">
-                <button role="radio" aria-checked={mode === "demo"} onClick={() => setMode("demo")}
+                <button role="radio" disabled={loading} aria-checked={mode === "demo"} onClick={() => setMode("demo")}
                   className={cn("flex items-center gap-1.5 rounded-[5px] px-2.5 py-1 text-xs font-medium text-muted-foreground", mode === "demo" && "bg-card text-foreground shadow-sm")}>
                   <FlaskConical className="size-3.5" /> Demo mode
                 </button>
-                <button role="radio" aria-checked={mode === "claude"} disabled={!claudeReady} onClick={() => setMode("claude")}
-                  title={claudeReady ? "" : "Set ANTHROPIC_API_KEY on the server to enable"}
+                <button role="radio" aria-checked={mode === "claude"} disabled={loading || !claudeReady} onClick={() => setMode("claude")}
+                  title={claudeReady ? "" : "Set the server API key and model to enable"}
                   className={cn("flex items-center gap-1.5 rounded-[5px] px-2.5 py-1 text-xs font-medium text-muted-foreground disabled:opacity-50", mode === "claude" && "bg-card text-foreground shadow-sm")}>
-                  <Sparkles className="size-3.5" /> Claude {claudeReady ? "" : "(no key)"}
+                  <Sparkles className="size-3.5" /> Claude {claudeReady ? "" : "(off)"}
                 </button>
               </div>
               <Button variant="brand" onClick={extract} disabled={loading}>
@@ -108,7 +112,7 @@ export default function BrainDumpPage() {
           <CardHeader className="pb-2"><div><CardTitle>Demo inputs</CardTitle><CardDescription>Fictional notes to try</CardDescription></div></CardHeader>
           <CardContent className="space-y-1.5">
             {DEMO_BRAIN_DUMPS.map((d) => (
-              <button key={d.label} onClick={() => { setText(d.text); setError(null); }}
+              <button key={d.label} disabled={loading} onClick={() => { setText(d.text); setError(null); }}
                 className="group flex w-full items-start justify-between gap-2 rounded-md border px-3 py-2 text-left text-[13px] transition-colors hover:bg-accent">
                 <div className="min-w-0"><p className="font-medium">{d.label}</p><p className="mt-0.5 line-clamp-2 text-[11px] text-muted-foreground">{d.text}</p></div>
                 <ArrowRight className="mt-0.5 size-3.5 shrink-0 text-muted-foreground group-hover:text-foreground" />
@@ -153,6 +157,9 @@ function ReviewPanel({ draft, setDraft, onApprove }: { draft: Extraction; setDra
 
   const approve = () => {
     const errs: Record<string, string> = {};
+    const excluded = new Set(draft.tasks.filter(t => !t.include).map(t => t.tempId));
+    if (draft.tasks.some(t => t.include && t.dependsOn.some(id => excluded.has(id))) &&
+        !confirm("An included task depends on an excluded task. Save without that dependency?")) return;
     draft.tasks.forEach((t) => { if (t.include && t.title.trim().length < 3) errs[t.tempId] = "Title needs at least 3 characters"; });
     draft.decisions.forEach((d) => { if (d.include && d.title.trim().length < 3) errs[d.tempId] = "Title needs at least 3 characters"; });
     setErrors(errs);
@@ -186,7 +193,7 @@ function ReviewPanel({ draft, setDraft, onApprove }: { draft: Extraction; setDra
                 <input type="checkbox" checked={t.include} onChange={(e) => update(t.tempId, { include: e.target.checked })} aria-label={`Include ${t.title}`} className="mt-2 size-3.5 accent-[hsl(var(--brand))]" />
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2">
-                    <Input value={t.title} onChange={(e) => update(t.tempId, { title: e.target.value })} aria-label="Task title" className={cn("font-medium", errors[t.tempId] && "border-danger")} />
+                    <Input maxLength={160} value={t.title} onChange={(e) => update(t.tempId, { title: e.target.value })} aria-label="Task title" className={cn("font-medium", errors[t.tempId] && "border-danger")} />
                     {t.isFollowUp && <Badge variant="outline"><CornerDownRight /> Follow-up</Badge>}
                   </div>
                   {errors[t.tempId] && <p className="mt-1 text-[11px] text-danger">{errors[t.tempId]}</p>}
@@ -284,7 +291,7 @@ function Tracker() {
                 <NativeSelect aria-label="Status" className="w-32" value={t.status} onChange={(e) => updateTask(t.id, { status: e.target.value as TaskStatus })}>
                   {Object.entries(STATUS_META).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
                 </NativeSelect>
-                <Button variant="ghost" size="icon" aria-label="Delete task" onClick={() => deleteTask(t.id)}><Trash2 /></Button>
+                <Button variant="ghost" size="icon" aria-label="Delete task" onClick={() => { if (confirm("Delete this task and remove its dependency links?")) deleteTask(t.id); }}><Trash2 /></Button>
               </div>
             </li>
           );

@@ -141,7 +141,7 @@ function TaskTable() {
             {t.source !== "seed" && t.source !== "manual" && <Badge variant="outline">from brain dump</Badge>}
           </div>
           {t.status === "blocked" && (
-            <Input aria-label="Blocker reason" className="mt-1.5 h-7 max-w-md border-danger/40 text-xs" placeholder="What is blocking this? Who can unblock it?" defaultValue={t.blocker ?? ""}
+            <Input aria-label="Blocker reason" className="mt-1.5 h-7 max-w-md border-danger/40 text-xs" placeholder="What is blocking this? Who can unblock it?" key={t.id} defaultValue={t.blocker ?? ""}
               onBlur={(e) => e.target.value !== (t.blocker ?? "") && updateTask(t.id, { blocker: e.target.value })} />
           )}
         </div>
@@ -151,7 +151,7 @@ function TaskTable() {
           </NativeSelect>
           <Input type="date" aria-label="Due date" className={cn("w-[132px] text-xs", late && "border-danger/50 text-danger")} value={t.due ?? ""} onChange={(e) => updateTask(t.id, { due: e.target.value || null })} />
           <StatusSelect label="Status" value={t.status} onChange={(s) => updateTask(t.id, { status: s })} />
-          <Button size="icon-sm" variant="ghost" aria-label="Delete task" onClick={() => deleteTask(t.id)}><Trash2 /></Button>
+          <Button size="icon-sm" variant="ghost" aria-label="Delete task" onClick={() => { if (confirm("Delete this task and remove its dependency links?")) deleteTask(t.id); }}><Trash2 /></Button>
         </div>
       </li>
     );
@@ -262,7 +262,7 @@ function Report() {
       <CardHeader className="flex-col gap-3 border-b sm:flex-row sm:items-center">
         <div><CardTitle>Weekly executive report</CardTitle><CardDescription>Built only from dashboard data and updates live as you edit. No figures are estimated or invented.</CardDescription></div>
         <div className="flex gap-2">
-          <Button size="sm" variant="outline" onClick={() => { navigator.clipboard?.writeText(r.markdown).then(() => toast("Report copied as Markdown"), () => toast("Copy failed: use Download instead")); }}><Copy /> Copy</Button>
+          <Button size="sm" variant="outline" onClick={() => { if (!navigator.clipboard) return toast("Clipboard unavailable. Use Download instead."); navigator.clipboard.writeText(r.markdown).then(() => toast("Report copied as Markdown"), () => toast("Copy failed: use Download instead")); }}><Copy /> Copy</Button>
           <Button size="sm" onClick={() => {
             const url = URL.createObjectURL(new Blob([r.markdown], { type: "text/markdown" }));
             const a = Object.assign(document.createElement("a"), { href: url, download: `weekly-report-${r.generatedFor}.md` });
@@ -273,7 +273,7 @@ function Report() {
       <CardContent className="space-y-6 pt-5">
         <p className="rounded-md bg-muted px-4 py-3 text-[14px] leading-relaxed"><span className="font-semibold">Summary · </span>{r.headline}</p>
         <div className="grid gap-6 md:grid-cols-2">
-          <Section title="Completed this week" items={r.completed} empty="Nothing completed in the last 7 days." />
+          <Section title="Completed in the last 7 days" items={r.completed} empty="Nothing completed in the last 7 days." />
           <Section title="Behind schedule" items={r.behind} empty="Nothing overdue." />
           <Section title="Blockers" items={r.blockers} empty="No blockers." />
           <Section title="Decisions needed from the CEO" items={r.decisions} empty="No pending decisions." />
@@ -311,7 +311,7 @@ function AddTaskButton() {
         <DialogContent>
           <DialogHeader><DialogTitle>Add task</DialogTitle><DialogDescription>Owner and due date are required: unowned work is how launches slip.</DialogDescription></DialogHeader>
           <div className="space-y-3">
-            <div><Label htmlFor="nt-title">Title</Label><Input id="nt-title" className={cn("mt-1", err.title && "border-danger")} value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} />{err.title && <p className="mt-1 text-[11px] text-danger">{err.title}</p>}</div>
+            <div><Label htmlFor="nt-title">Title</Label><Input id="nt-title" maxLength={160} className={cn("mt-1", err.title && "border-danger")} value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} />{err.title && <p className="mt-1 text-[11px] text-danger">{err.title}</p>}</div>
             <div className="grid grid-cols-2 gap-3">
               <div><Label htmlFor="nt-proj">Project</Label><NativeSelect id="nt-proj" className="mt-1" value={f.projectId} onChange={(e) => setF({ ...f, projectId: e.target.value })}><option value="">General</option>{projects.map((p) => <option key={p.id} value={p.id}>{p.shortName}</option>)}</NativeSelect></div>
               <div><Label htmlFor="nt-owner">Owner</Label><NativeSelect id="nt-owner" className={cn("mt-1", err.ownerId && "border-danger")} value={f.ownerId} onChange={(e) => setF({ ...f, ownerId: e.target.value })}><option value="">Choose…</option>{team.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</NativeSelect>{err.ownerId && <p className="mt-1 text-[11px] text-danger">{err.ownerId}</p>}</div>

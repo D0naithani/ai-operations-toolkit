@@ -46,9 +46,9 @@ export default function Home() {
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-2 text-xs">
           {status === null ? <span className="skeleton h-5 w-40" /> : status.claudeConfigured ? (
-            <Badge variant="brand"><Sparkles /> Claude connected on the server ({status.model})</Badge>
+            <Badge variant="brand"><Sparkles /> Claude configured on the server ({status.model})</Badge>
           ) : (
-            <Badge variant="warning"><FlaskConical /> Demo mode: no API key set, so a rule-based parser stands in for AI</Badge>
+            <Badge variant="warning"><FlaskConical /> Demo mode: live extraction disabled, so a rule-based parser stands in for AI</Badge>
           )}
           {stats.map((s) => <Badge key={s} variant="outline" className="tabular">{s}</Badge>)}
         </div>

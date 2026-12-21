@@ -72,8 +72,8 @@ export function weeklyReport({ projects, tasks, milestones, decisions, team, ref
   const weekAgo = now - 7 * 86_400_000;
 
   const completed = [
-    ...milestones.filter((m) => m.status === "done" && m.completedAt && Date.parse(m.completedAt) >= weekAgo).map((m) => `Milestone: ${m.title} (${proj(m.projectId)}, ${who(m.ownerId)})`),
-    ...tasks.filter((t) => t.status === "done" && t.completedAt && Date.parse(t.completedAt) >= weekAgo).map((t) => `${t.title} (${proj(t.projectId)}, ${who(t.ownerId)})`),
+    ...milestones.filter((m) => m.status === "done" && m.completedAt && Date.parse(m.completedAt) >= weekAgo && Date.parse(m.completedAt) <= now).map((m) => `Milestone: ${m.title} (${proj(m.projectId)}, ${who(m.ownerId)})`),
+    ...tasks.filter((t) => t.status === "done" && t.completedAt && Date.parse(t.completedAt) >= weekAgo && Date.parse(t.completedAt) <= now).map((t) => `${t.title} (${proj(t.projectId)}, ${who(t.ownerId)})`),
   ];
   const behind = [
     ...overdue(milestones, ref).map((m) => `Milestone: ${m.title}, ${Math.abs(daysBetween(ref, m.due))}d overdue (${who(m.ownerId)})`),
@@ -81,7 +81,7 @@ export function weeklyReport({ projects, tasks, milestones, decisions, team, ref
   ];
   const blockers = [
     ...milestones.filter((m) => m.status === "blocked").map((m) => `Milestone: ${m.title} (${who(m.ownerId)})`),
-    ...tasks.filter((t) => t.status === "blocked").map((t) => `${t.title}: ${t.blocker ?? "no reason recorded"} (${who(t.ownerId)})`),
+    ...tasks.filter((t) => t.status === "blocked").map((t) => `${t.title}: ${t.blocker?.trim() || "no reason recorded"} (${who(t.ownerId)})`),
   ];
   const pending = decisions.filter((d) => d.status === "pending").sort((a, b) => (a.needBy ?? "9999").localeCompare(b.needBy ?? "9999"));
   const decisionLines = pending.map((d) => `${d.title}${d.needBy ? `, needed by ${fmtDate(d.needBy)}` : ""}`);
@@ -99,16 +99,16 @@ export function weeklyReport({ projects, tasks, milestones, decisions, team, ref
 
   const health = projects.map((p) => ({ p, h: projectHealth(p, tasks, milestones, ref) }));
   const offTrack = health.filter((x) => x.h.health !== "on_track").map((x) => x.p.shortName);
-  const headline = `${completed.length} item${completed.length === 1 ? "" : "s"} completed this week, ${behind.length} behind schedule, ${blockers.length} blocked, ${pending.length} decision${pending.length === 1 ? "" : "s"} awaiting the CEO.` +
+  const headline = `${completed.length} item${completed.length === 1 ? "" : "s"} completed in the last 7 days, ${behind.length} behind schedule, ${blockers.length} blocked, ${pending.length} decision${pending.length === 1 ? "" : "s"} awaiting the CEO.` +
     (offTrack.length ? ` Needs attention: ${offTrack.join(", ")}.` : " All projects on track.");
 
   const section = (title: string, lines: string[], empty: string) => `## ${title}\n${lines.length ? lines.map((l) => `- ${l}`).join("\n") : `- ${empty}`}\n`;
   const markdown = [
-    `# Weekly executive report (week of ${fmtDate(ref, { day: "numeric", month: "long", year: "numeric" })})`,
+    `# Weekly executive report (as of ${fmtDate(ref, { day: "numeric", month: "long", year: "numeric" })})`,
     `_Generated from live dashboard data. No figures are estimated._\n`,
     `**Summary:** ${headline}\n`,
     `## Project health\n${health.map(({ p, h }) => `- **${p.name}**: ${h.health.replace("_", " ")}, ${h.progress}% of milestones done${h.reasons.length ? ` (${h.reasons.join(", ")})` : ""}`).join("\n")}\n`,
-    section("Completed this week", completed, "Nothing marked complete in the last 7 days."),
+    section("Completed in the last 7 days", completed, "Nothing marked complete in the last 7 days."),
     section("Behind schedule", behind, "Nothing overdue."),
     section("Blockers", blockers, "No blockers recorded."),
     section("Decisions needed from the CEO", decisionLines, "No pending decisions."),
